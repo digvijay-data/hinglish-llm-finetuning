@@ -64,7 +64,7 @@ def main():
     chats = [messages(r["message"], r["facts"], a.style) for r in data]
     outputs, start = [""] * len(data), time.time()
     if a.server:
-        with ThreadPoolExecutor(2) as pool:
+        with ThreadPoolExecutor(4) as pool:
             outputs = list(pool.map(lambda c: ask_server(a.server, c, a.schema), chats))
     else:
         model, tok = load(a.adapter or None, a.base)

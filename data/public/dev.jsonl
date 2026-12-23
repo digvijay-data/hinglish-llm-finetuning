@@ -1,0 +1,200 @@
+{"prompt": "Name the intent of this request.\nrequest: 20 minutes ke liye alarm ko snooze karen", "target": "snooze_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: timer ko phir se shuru karen", "target": "resume_timer"}
+{"prompt": "Name the intent of this request.\nrequest: Is weekend ko sabse ache parades kahaan par hai", "target": "get_event"}
+{"prompt": "Name the intent of this request.\nrequest: agle hafte jack ko get - well card bhejne ke liye mujhe yaad dilaen .", "target": "create_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: mere timer me kitna waqt bacha hai", "target": "get_timer"}
+{"prompt": "Name the intent of this request.\nrequest: 6 am ke liye alarm ko set kardo", "target": "create_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: kya aaj aap mujhe kaam ke baad James ko pick up karne ke liye yad dila sakte hai", "target": "create_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: Kya aaj yaha cold hone wala hai", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: America me hottest city aaj konsa he", "target": "unsupported_weather"}
+{"prompt": "Name the intent of this request.\nrequest: Christmas ke tree lightings", "target": "get_event"}
+{"prompt": "Name the intent of this request.\nrequest: Muje bataiye ki is week store me kya he", "target": "get_event"}
+{"prompt": "Name the intent of this request.\nrequest: Kya me Spotify par sabhi Fleetwood Mac ko play kar sakta hu ?", "target": "play_music"}
+{"prompt": "Name the intent of this request.\nrequest: aur kitna time bacha hai", "target": "get_timer"}
+{"prompt": "Name the intent of this request.\nrequest: Mujhe ab chicken ki zaroorat nahi hai, wo reminder ko delete karo", "target": "delete_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: mere cheese kharidne ke reminder ko cancel kariye", "target": "delete_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: work reminders bataye", "target": "get_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: kya kal barf padegi", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: please 22 minutes ko timer mei add kardijiye", "target": "add_time_timer"}
+{"prompt": "Name the intent of this request.\nrequest: timer ko band kardo", "target": "pause_timer"}
+{"prompt": "Name the intent of this request.\nrequest: Me Sarah ko voice message se reply dena chahti hu", "target": "send_message"}
+{"prompt": "Name the intent of this request.\nrequest: Disneyland jaane ke liye sabse acha raasta konsa hai ?", "target": "get_directions"}
+{"prompt": "Name the intent of this request.\nrequest: bahar kaisa hai", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: mere chat requests ko dikhao", "target": "get_message"}
+{"prompt": "Name the intent of this request.\nrequest: is hafte ke liye mere sabhi alarms ko display karo", "target": "get_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: Kya Belt Parkway par koi traffic hai", "target": "get_info_traffic"}
+{"prompt": "Name the intent of this request.\nrequest: song ko rok do .", "target": "pause_music"}
+{"prompt": "Name the intent of this request.\nrequest: eye doctor ke liye mera reminder kab hai ?", "target": "get_reminder_date_time"}
+{"prompt": "Name the intent of this request.\nrequest: is morning ke liye set kiye gaye reminders delete kare", "target": "delete_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: 2 hours ke liye timer ko set kardo", "target": "create_timer"}
+{"prompt": "Name the intent of this request.\nrequest: house music ko bajao", "target": "play_music"}
+{"prompt": "Name the intent of this request.\nrequest: Kya is year koi Easter Egg hunts he", "target": "get_event"}
+{"prompt": "Name the intent of this request.\nrequest: time ko shut off kare", "target": "pause_timer"}
+{"prompt": "Name the intent of this request.\nrequest: aaj raat Xenia High School Stadium mei kya ho raha hai", "target": "get_event"}
+{"prompt": "Name the intent of this request.\nrequest: wo kitni snow predict karrahe hai ?", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: Is song ko chhod dijiye", "target": "skip_track_music"}
+{"prompt": "Name the intent of this request.\nrequest: sarey alarms delete karo", "target": "delete_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: subah 7 aur 8 bajhe ke liye ek alarm set kariye", "target": "create_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: Kal ke liye alarm ko set kare", "target": "create_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: Kellie ko message kare ki muje office me 3 : 00 baje milo .", "target": "send_message"}
+{"prompt": "Name the intent of this request.\nrequest: Kya muje aaj coat chahiye ?", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: landlord se milne ke liye mere weekly reminder hataye", "target": "delete_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: kitna time bacha hai", "target": "get_timer"}
+{"prompt": "Name the intent of this request.\nrequest: aj Houston ke liye hour by hour forecast kya hai ?", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: Kya abhi LA tak jane ke liye traffic kharab he", "target": "get_info_traffic"}
+{"prompt": "Name the intent of this request.\nrequest: Sird Akon ke music bajayen", "target": "play_music"}
+{"prompt": "Name the intent of this request.\nrequest: Meri chat laiye", "target": "get_message"}
+{"prompt": "Name the intent of this request.\nrequest: Next Tuesday se pehle mujhe Stu ke shirt par se daag nikaalne ke liye yaad dilaayen", "target": "create_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: Raaste me traffic kaisa hai", "target": "get_info_traffic"}
+{"prompt": "Name the intent of this request.\nrequest: mai ne kounse reminders set kiya hai ?", "target": "get_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: tomorrow morning at 6 am ka ' wake me up ' alarm set kijiye", "target": "create_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: Muje address dekhne ke liye 10 minutes me remind karaye", "target": "create_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: San Francisco me temperature C he", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: 30 minutes ke liye reminder set kare", "target": "create_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: timer ko reset kardijiye", "target": "restart_timer"}
+{"prompt": "Name the intent of this request.\nrequest: St Louis area me the Nutcracker ballet shows kab hai", "target": "get_event"}
+{"prompt": "Name the intent of this request.\nrequest: mujhe austin pahunchne me kitna waqt lagega", "target": "get_estimated_duration"}
+{"prompt": "Name the intent of this request.\nrequest: zoo lights kitni dair tak zoo me chalti hai", "target": "get_event"}
+{"prompt": "Name the intent of this request.\nrequest: kal 5 am ke liye alarm set karen", "target": "create_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: aaj beach par hawa kitni tez hai", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: ek taylor swift ki playlist banao", "target": "create_playlist_music"}
+{"prompt": "Name the intent of this request.\nrequest: sad hone ke liye music dhundey", "target": "play_music"}
+{"prompt": "Name the intent of this request.\nrequest: 80 ' s ka station chaalu karen", "target": "play_music"}
+{"prompt": "Name the intent of this request.\nrequest: timer ko phir se shuru karo", "target": "resume_timer"}
+{"prompt": "Name the intent of this request.\nrequest: video message create karo", "target": "send_message"}
+{"prompt": "Name the intent of this request.\nrequest: aj ke liye high kya hai ?", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: aj weather kaisa hai ?", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: mere messages dikhao", "target": "get_message"}
+{"prompt": "Name the intent of this request.\nrequest: Cindy ko message kariye ki agar wo late hogi toh mujhe call kare", "target": "send_message"}
+{"prompt": "Name the intent of this request.\nrequest: mausam kaisa hai", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: timer ko 25 minutes se lekar 20 minutes tak kam kare", "target": "update_timer"}
+{"prompt": "Name the intent of this request.\nrequest: abhi tornado kaha located hai", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: George ko message karo , she is here now . Safe and sound .", "target": "send_message"}
+{"prompt": "Name the intent of this request.\nrequest: kya i - 5 par Portland se Seattle ki oor jaane wala traffic slow hai", "target": "get_info_traffic"}
+{"prompt": "Name the intent of this request.\nrequest: El Paso ki trip par mai I 10 ya I 25 use karunga", "target": "unsupported_navigation"}
+{"prompt": "Name the intent of this request.\nrequest: Aaj ka low temperature kya he ?", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: laurie ko message bhejo ki mai 10 minutes late hu", "target": "send_message"}
+{"prompt": "Name the intent of this request.\nrequest: is haftey gym workout ke liye timer reset kare", "target": "restart_timer"}
+{"prompt": "Name the intent of this request.\nrequest: Kansas City se New York tak kitne miles hai", "target": "get_distance"}
+{"prompt": "Name the intent of this request.\nrequest: Mujhe aur contact lens solution khareedne ka yaad dilaiye", "target": "create_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: ye song ko skip karen ise dislike karen", "target": "dislike_music"}
+{"prompt": "Name the intent of this request.\nrequest: aj ka weather kaisa hai", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: Kya aap last song ek baar aur repeat kar sakte he", "target": "previous_track_music"}
+{"prompt": "Name the intent of this request.\nrequest: Kya muje aaj raincoat ki zarurat hogi", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: timer me 15 minutes add karo", "target": "add_time_timer"}
+{"prompt": "Name the intent of this request.\nrequest: Muje mere jumping jacks group ke sabhi naye video messages dikhao", "target": "get_message"}
+{"prompt": "Name the intent of this request.\nrequest: Today mere walking timer me another 30 minutes add kare", "target": "add_time_timer"}
+{"prompt": "Name the intent of this request.\nrequest: Kya aaj humid hai ?", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: Bob ko message karo aur use pucho ki lunch ke liye vo kitne baje milna chahta he.", "target": "send_message"}
+{"prompt": "Name the intent of this request.\nrequest: 3 minutes ke baad timer ko phir se shuru karen", "target": "resume_timer"}
+{"prompt": "Name the intent of this request.\nrequest: sham 11 baje ka mousam kaisa hai", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: taylor swift ko play kare", "target": "play_music"}
+{"prompt": "Name the intent of this request.\nrequest: Muje subah me gas lene ke liye remind karaye", "target": "create_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: Is song ko like mat karo", "target": "dislike_music"}
+{"prompt": "Name the intent of this request.\nrequest: kya concert ki wajah se koi sadak band hai ?", "target": "get_info_traffic"}
+{"prompt": "Name the intent of this request.\nrequest: 10 minutes ke liye timer set kardo", "target": "create_timer"}
+{"prompt": "Name the intent of this request.\nrequest: Dawn ko message karo ke I like your kisses .", "target": "send_message"}
+{"prompt": "Name the intent of this request.\nrequest: Me kitne minutes se daud raha hu", "target": "get_timer"}
+{"prompt": "Name the intent of this request.\nrequest: Kya muje I -75 par kisi detours ki ummid karni chahiye", "target": "get_info_traffic"}
+{"prompt": "Name the intent of this request.\nrequest: shehar me sabse achi shushi", "target": "unsupported_event"}
+{"prompt": "Name the intent of this request.\nrequest: Muje meri mom ke ghar se the nearest dry cleaners tak ka direction bataye", "target": "get_directions"}
+{"prompt": "Name the intent of this request.\nrequest: house music play kare", "target": "play_music"}
+{"prompt": "Name the intent of this request.\nrequest: Nanette ko message de ki mai aaj usko final report email karunga .", "target": "send_message"}
+{"prompt": "Name the intent of this request.\nrequest: meri location aur destination ke beech kya koi sadak ban rahee hai", "target": "get_info_traffic"}
+{"prompt": "Name the intent of this request.\nrequest: mujhe party reminder ki details dekhne do", "target": "get_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: Lancashire ke liye forecast kya hai ?", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: kal ke liye meri early morning workout ke reminder ko hata do", "target": "delete_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: Saturday ko hamare beach trip ka reminder ko hata den", "target": "delete_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: is gaaney ko repeat kare", "target": "replay_music"}
+{"prompt": "Name the intent of this request.\nrequest: houston me shen yun", "target": "get_event"}
+{"prompt": "Name the intent of this request.\nrequest: Alarm cancel kare", "target": "delete_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: Mere music ko shuffle kare", "target": "start_shuffle_music"}
+{"prompt": "Name the intent of this request.\nrequest: oil badalne ke liye mujhe ek naya reminder banane me madad karen .", "target": "help_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: San Francisco me traffic kaisi hai this evening", "target": "get_info_traffic"}
+{"prompt": "Name the intent of this request.\nrequest: Dog grooming ke reminder ko saturday ke liye move kardo", "target": "update_reminder_date_time"}
+{"prompt": "Name the intent of this request.\nrequest: is gaaney ko repeat kare", "target": "replay_music"}
+{"prompt": "Name the intent of this request.\nrequest: chat requests ko view kare", "target": "get_message"}
+{"prompt": "Name the intent of this request.\nrequest: din me teen bar meri dawa ko lene ke liye ek daily reminder set kare at 7a , 3p , and 11p", "target": "create_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: Kya aaj poora din cloudy rahega ?", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: 10 seconds add karo", "target": "add_time_timer"}
+{"prompt": "Name the intent of this request.\nrequest: please timer ko fir se shuru kardijiye", "target": "resume_timer"}
+{"prompt": "Name the intent of this request.\nrequest: alarm ko snooze kare", "target": "snooze_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: timer resume kare", "target": "resume_timer"}
+{"prompt": "Name the intent of this request.\nrequest: mujhe hardy mein thode events dijiye", "target": "get_event"}
+{"prompt": "Name the intent of this request.\nrequest: alarm time change karo", "target": "update_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: Kya muje umbrella lana chahiye", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: Kingsland aur Atlanta ke beech traffic kesa he", "target": "get_info_traffic"}
+{"prompt": "Name the intent of this request.\nrequest: Me un last three songs ko fir se chalana chahta hu", "target": "previous_track_music"}
+{"prompt": "Name the intent of this request.\nrequest: meri maa ko aj raat 8 bajhe mera backpack drop karne ke liye yaad dilaye", "target": "create_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: mujhe sunday ko watter bottles khareedne ke liye yaad dilaayen", "target": "create_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: subah 11 baje ke liye alarm set kardo", "target": "create_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: idhar se walmart tak kitna dur hai", "target": "get_estimated_duration"}
+{"prompt": "Name the intent of this request.\nrequest: Is weekend par Couponing class hone wali hai", "target": "get_event"}
+{"prompt": "Name the intent of this request.\nrequest: kitna time bacha hai", "target": "get_timer"}
+{"prompt": "Name the intent of this request.\nrequest: kya aaj highway par traffic accident hua tha", "target": "get_info_traffic"}
+{"prompt": "Name the intent of this request.\nrequest: kya market street par koi construction delays hai", "target": "get_info_traffic"}
+{"prompt": "Name the intent of this request.\nrequest: maine kahaa mujhe aur stamps laane ke liye yaad dilaayen", "target": "create_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: Muje weekdays ke liye 5 pm ka alarm chahiye .", "target": "create_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: Aaj shaam ko sab se bhari traffic kab hone wala he", "target": "get_info_traffic"}
+{"prompt": "Name the intent of this request.\nrequest: Abhi se 8 ghante ke liye alarm set karen", "target": "create_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: Muje is week Ellie ke school ki supplies order karne ke liye remind karaye .", "target": "create_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: aaj subah kya snow padegi", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: Mere reminder ko Next friday ke liye Reschedule kare , for my dentist appointment .", "target": "update_reminder_date_time"}
+{"prompt": "Name the intent of this request.\nrequest: saarey alarms cancel kardo", "target": "delete_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: Thursdays par recurring reminders set kare ki ab din de dauraan John Green Parrot me kaam karta hai", "target": "create_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: timer ko abhi shuru kare", "target": "create_timer"}
+{"prompt": "Name the intent of this request.\nrequest: Work alarms ke liye reminders nikaliye", "target": "delete_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: Kya timer abhi chalu he ?", "target": "get_timer"}
+{"prompt": "Name the intent of this request.\nrequest: Kal raat ke liye mere meal prep reminders kya he ?", "target": "get_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: virtual assistant meeting ke group ko remind kare", "target": "create_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: agr mai 5 min mein mere ghar se nikalta hoon , toh kya mai din khatam hone se pehle Walmart pahuch jaunga ?", "target": "get_estimated_arrival"}
+{"prompt": "Name the intent of this request.\nrequest: please kya aap mujhe mere kal ke reminders ke baare me bata sakte hai", "target": "get_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: Timer me kitna time bacha hai?", "target": "get_timer"}
+{"prompt": "Name the intent of this request.\nrequest: Mere liye timer set kare", "target": "create_timer"}
+{"prompt": "Name the intent of this request.\nrequest: Florida me Walt Disney World ke liye mujhe driving directions do", "target": "get_directions"}
+{"prompt": "Name the intent of this request.\nrequest: Is hafte ke liye Hamilton Musical", "target": "get_event"}
+{"prompt": "Name the intent of this request.\nrequest: peter ko message kijiye ki mai apni health condition ki wajah se thode din chutti lena chahta hun .", "target": "send_message"}
+{"prompt": "Name the intent of this request.\nrequest: last song ko dohrayen", "target": "previous_track_music"}
+{"prompt": "Name the intent of this request.\nrequest: Mere Thursday ke alarms kab schedule kiye gaye he ?", "target": "get_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: HOURLY TEMPARATURE KYA HAI", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: Aaj Chicago me traffic kaisa hai", "target": "get_info_traffic"}
+{"prompt": "Name the intent of this request.\nrequest: mujhe work start karne ke liye har subah 9 baje alert chahiye .", "target": "create_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: Jean ko message bheje ki poor Huron sailing festival friday ki subah jaldi shuru hoga please ETA ke sath jawab de", "target": "send_message"}
+{"prompt": "Name the intent of this request.\nrequest: Naye alarm ki setting .", "target": "create_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: The 22 par traffic he kya?", "target": "get_info_traffic"}
+{"prompt": "Name the intent of this request.\nrequest: Is sunday Pittsburgh me events he", "target": "get_event"}
+{"prompt": "Name the intent of this request.\nrequest: Mai highways me kitna dheeme drive karsakta hu", "target": "unsupported_navigation"}
+{"prompt": "Name the intent of this request.\nrequest: kya kal sunbathe karne ke liye din acha hai ?", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: Meri driving ghar se kitni lambi he", "target": "get_estimated_duration"}
+{"prompt": "Name the intent of this request.\nrequest: Calfornia ke liye weather kaisa dikh raha hai ?", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: Jab me apne school project par kam kar raha hu tab mera alarm har do ghante ke liye set kare", "target": "create_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: Aaj mere paas konse reminders he for chores ?", "target": "get_reminder"}
+{"prompt": "Name the intent of this request.\nrequest: classical music play karo", "target": "play_music"}
+{"prompt": "Name the intent of this request.\nrequest: agle week Seattle me karne ke liye cheezen", "target": "get_event"}
+{"prompt": "Name the intent of this request.\nrequest: Mujhe Messenger par meri mom se messages haasil karen", "target": "get_message"}
+{"prompt": "Name the intent of this request.\nrequest: Muje next week ke liye forecast dijiye", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: Muje bataiye ki Miami me traffic abhi kesa he", "target": "get_info_traffic"}
+{"prompt": "Name the intent of this request.\nrequest: is alarm ko abhi reset karo aur dopahar 2 bajhe shuru karo", "target": "silence_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: aj kitni garmi hone wali hai", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: kya interstate 45 par intersection hai where I can loop around and get on to Davis Street in Conroe Texas ?", "target": "unsupported_navigation"}
+{"prompt": "Name the intent of this request.\nrequest: 5 minutes ke liye mere timer ko phir se shuru karen", "target": "restart_timer"}
+{"prompt": "Name the intent of this request.\nrequest: mera timer cancel kar do", "target": "delete_timer"}
+{"prompt": "Name the intent of this request.\nrequest: grandma ke raaste me kesa dikh raha he", "target": "get_info_traffic"}
+{"prompt": "Name the intent of this request.\nrequest: alarm bajne mei kitne ghante hein", "target": "get_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: abhi se ek ghante ka alarm set kariye", "target": "create_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: mere timer ko roko", "target": "pause_timer"}
+{"prompt": "Name the intent of this request.\nrequest: Ring Road ka istemal karte huye mere ghar ke liye time nikale", "target": "get_estimated_duration"}
+{"prompt": "Name the intent of this request.\nrequest: Mujhe west coast ke liye forecast batayen", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: alarm ko band kar do", "target": "silence_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: Kal raat ek acha punch show kahan hai", "target": "get_event"}
+{"prompt": "Name the intent of this request.\nrequest: subah 7 baje ke liye alarm create kare", "target": "create_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: Is song ko skip kijiye", "target": "skip_track_music"}
+{"prompt": "Name the intent of this request.\nrequest: downtown orlando mein Friday ki raat ko Club events", "target": "get_event"}
+{"prompt": "Name the intent of this request.\nrequest: kya is weekend koi kid friendly events hai", "target": "get_event"}
+{"prompt": "Name the intent of this request.\nrequest: is afternoon ki meri commute kesi dikh rahi he", "target": "get_info_traffic"}
+{"prompt": "Name the intent of this request.\nrequest: every hour on the hour ke liye alarms setup kare", "target": "create_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: 7 : 54 am ke liye alarm set kare", "target": "create_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: Ann Arbor se baahar nikalne ke liye sabse tez raasta kaun sa hai", "target": "get_directions"}
+{"prompt": "Name the intent of this request.\nrequest: 5 din ke forecast me baarish hone wali he kya ?", "target": "get_weather"}
+{"prompt": "Name the intent of this request.\nrequest: mere set kiye huwe alarm ko hata do", "target": "delete_alarm"}
+{"prompt": "Name the intent of this request.\nrequest: Me holiday ke reminders ko kese set up karu ?", "target": "help_reminder"}

@@ -87,7 +87,7 @@ def main():
     rng = random.Random(7)
     model, tok = load(None, a.base)
     model = get_peft_model(model, LoraConfig(
-        r=a.rank, lora_alpha=2 * a.rank, lora_dropout=0.05, task_type="CAUSAL_LM",
+        r=a.rank, lora_alpha=2 * a.rank, lora_dropout=0.0, task_type="CAUSAL_LM",
         target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]))
     for p in model.parameters():
         if p.requires_grad:
@@ -133,7 +133,8 @@ def main():
             step += 1
             running.append(loss.item())
             if step % 25 == 0 or step == total:
-                h = {"step": step, "train_loss": round(sum(running) / len(running), 4), "minutes": round((time.time() - start) / 60, 1)}
+                h = {"step": step, "train_loss": round(sum(running) / len(running), 4),
+                     "minutes": round((time.time() - start) / 60, 1)}
                 running = []
                 if step % 125 == 0 or step == total:
                     h["dev_loss"] = round(dev_loss(), 4)
