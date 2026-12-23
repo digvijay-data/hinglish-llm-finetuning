@@ -12,7 +12,7 @@ took 58 minutes on 4 CPU cores with no GPU.
 
 ## The result
 
-Tested on **209 hand-written messages** that were fixed before training started:
+Tested on **209 made-up customer messages**, written one by one apart from the training phrases and fixed before training started:
 
 | Model | Right action | Right request type | Fully correct | Seconds per message |
 |---|---:|---:|---:|---:|
@@ -33,7 +33,7 @@ date or amount that is missing from the order, and the reply is in the customer'
 
 ### Check on real people's messages
 
-My support messages are written by me, so I ran the same training recipe on
+The support messages were made up for this project, so I ran the same training recipe on
 [Hinglish-TOP](https://github.com/google-research-datasets/Hinglish-TOP-Dataset), where Google had people write Hinglish
 requests to a voice assistant. The task is to name the intent out of 58.
 
@@ -136,14 +136,14 @@ The compressed 639 MB file scored 89% on the right action, the same as the full 
 ## What the second training round changed
 
 The first model picked the right action on 88% of the test. Trying it by hand showed that it could miss messages that name
-the item instead of the order, such as "mera saree kab aayega". I wrote 30 such messages as a separate check, added item
+the item instead of the order, such as "mera saree kab aayega". I set aside 30 such messages as a separate check, added item
 names to the training data and trained again. The right action went from 28 to 29 of those 30 and from 88% to 89% on the
 test, both within the margin of error. So the 209 test messages were scored twice, and no test message was used for training.
 
 ## Limits
 
-- **Test messages are mine, not from a real shop.** They are written separately from the training phrases, but one person
-  wrote both. Expect a lower score on real chats until some of them are added to the training data.
+- **Test messages are made up, not from a real shop.** They were written separately from the training phrases, but in a
+  similar style. Expect a lower score on real chats until some of them are added to the training data.
 - **13% of answers are wrong**, mostly from misreading the request: "wapas mangwa lo raste se" (cancel) was taken as a return.
   The safety check cannot catch a misread request, because the action still fits the request the model thought it saw.
 - **Replies follow the trained wording.** The model fills in facts well but does not hold a long conversation: it answers
@@ -158,7 +158,7 @@ test, both within the margin of error. So the 209 test messages were scored twic
 ```
 hindesk/     policy, prompts, model loading, checks, safety guard
 scripts/     build data, train, evaluate, public benchmark, export
-data/        training data and hand-written dev and test messages
+data/        training data and separate dev and test messages
 adapter/     the trained weights (20 MB) and training log
 results/     every model answer on every test message
 app/         Streamlit demo

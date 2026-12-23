@@ -95,7 +95,7 @@ def try_page():
 
 def results_page():
     st.title("Results on 209 messages the model never saw")
-    st.write("Messages written by hand, separately from the training phrases. The numbers below are the share of messages where "
+    st.write("Made-up customer messages, written one by one apart from the training phrases. The numbers below are the share of messages where "
              "the model picked the right action. Untrained models with a long prompt get the full rulebook and four examples.")
     data = results()
     shown = [k for k in NAMES if k in data]
