@@ -18,7 +18,7 @@ CHECKS = {
     "action": "Right action",
     "intent": "Right request type",
     "order_id": "Right order ID",
-    "valid_json": "Usable JSON",
+    "valid_json": "JSON with known labels",
     "key_fact_in_reply": "Gives the key date",
     "no_made_up_numbers": "No made-up dates or amounts",
     "same_language": "Customer's language",
@@ -28,7 +28,7 @@ CHECKS = {
 def score_chart(data: dict) -> alt.Chart:
     keys = [k for k in NAMES if k in data]
     rows = [{"Check": CHECKS[c], "Model": NAMES[k], "Share": data[k]["scores"][c]["value"]}
-            for k in keys for c in ("fully_correct", "action", "intent", "valid_json", "same_language")]
+            for k in keys for c in ("fully_correct", "action", "intent", "same_language")]
     order = [NAMES[k] for k in keys]
     base = alt.Chart(pd.DataFrame(rows)).encode(
         y=alt.Y("Model:N", sort=order, title=None, axis=alt.Axis(ticks=False, domain=False, labelLimit=200)),

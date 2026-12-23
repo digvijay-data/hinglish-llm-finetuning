@@ -1,1 +1,162 @@
-# hinglish-llm-finetuning
+# Hinglish Support LLM
+
+[![CI](https://github.com/digvijay-data/hinglish-llm-finetuning/actions/workflows/ci.yml/badge.svg)](https://github.com/digvijay-data/hinglish-llm-finetuning/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.12%20%7C%203.13-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+
+**A small open-source LLM, fine-tuned to answer Hinglish customer messages for an online store.** It reads
+"size chhota hai, badal do", picks the action the shop should take, and writes the reply in Hinglish. Training
+took 75 minutes on 4 CPU cores with no GPU.
+
+![Demo](docs/screenshots/demo.gif)
+
+## The result
+
+Tested on **209 hand-written messages** that were fixed before training started:
+
+| Model | Right action | Right request type | Fully correct | Seconds per message |
+|---|---:|---:|---:|---:|
+| Qwen3 0.6B, untrained, same short prompt | 0% | 4% | 0% | 1.1 |
+| Qwen3 0.6B, untrained, full rulebook + 4 examples | 37% | 48% | 3% | 1.9 |
+| Qwen3 4B, untrained, full rulebook + 4 examples | 88% | **93%** | 28% | 6.1 |
+| **Qwen3 0.6B, fine-tuned, short prompt** | **88%** (95% CI 84 to 92) | 87% | **87%** | **0.6** |
+
+**What this means:** the trained 0.6B model picks the right action as often as a model about 7 times its size that is
+given the full rulebook, and answers about 9 times faster on the same machine.
+
+**Where the 4B model is better:** it understands the request type more often (93% against 87%). Its low "fully correct"
+score comes mostly from one habit: it copies the order ID from the order line even when the customer did not write one.
+With that check left out it scores 74%, and the trained model 87%.
+
+"Fully correct" means all of these pass: valid JSON with known labels, request type, order ID, action, the key date is in the reply, no
+date or amount that is missing from the order, and the reply is in the customer's language.
+
+### Check on real people's messages
+
+My support messages are written by me, so I ran the same training recipe on
+[Hinglish-TOP](https://github.com/google-research-datasets/Hinglish-TOP-Dataset), where Google had people write Hinglish
+requests to a voice assistant. The task is to name the intent out of 58.
+
+| Model | Right intent |
+|---|---:|
+| Qwen3 0.6B, untrained, with the list of intents + 8 examples | 9.5% (200 messages) |
+| Classic text classifier, no LLM | 83.7% (1,000 messages) |
+| **Qwen3 0.6B, fine-tuned** (15 minutes) | **84.3%** (1,000 messages) |
+
+### When you do not need an LLM
+
+If you only want to sort messages by type, a classic text classifier does the job. On my 209 messages it named the request
+type right 89% of the time, against 87% for the tuned model. The tuned model earns its place when you also want the action,
+the order ID and a reply in the customer's language from one step.
+
+## The problem
+
+Indian stores get most support messages in Hinglish: "paise kat gaye par order nahi bana". Spelling changes from person to
+person (nahi, nhi, nai). Small open models understand little of it, and large hosted models cost money per message and
+need customer chats to leave the company. A small tuned model runs on the shop's own server.
+
+## How it works
+
+```mermaid
+flowchart LR
+  msg[Customer message<br/>on WhatsApp] --> prompt
+  db[(Shop database<br/>order of this phone number)] -- one line of facts --> prompt[Short prompt]
+  prompt --> llm[Qwen3 0.6B<br/>+ trained adapter, 20 MB]
+  llm --> json[JSON: request type,<br/>order ID, action, reply]
+  json --> guard{Safety check}
+  guard -- passes --> send[Send reply,<br/>run action]
+  guard -- fails --> human[Hand over<br/>to a person]
+```
+
+1. **Look up.** The shop system finds the order for the customer's phone number and adds one line about it.
+2. **Answer.** The model returns JSON with the request type, order ID, action and reply.
+3. **Check.** Code compares the answer with the store policy and the order. A wrong action, a made-up date or an order ID
+   that is not on this number goes to a person instead.
+
+Example output:
+
+```json
+{"intent": "exchange_request", "order_id": null, "action": "start_exchange",
+ "reply": "Cotton Kurta ka exchange ho jayega, window 28 Dec tak khuli hai. Aapko kaunsa size ya colour chahiye?"}
+```
+
+## How it was trained
+
+| | |
+|---|---|
+| Base model | [Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) (Apache-2.0) |
+| Method | LoRA, rank 16: 10.1M of 596M weights are trained |
+| Data | 3,000 messages: 11 request types, 12 order states, 12 actions |
+| Labels | The action comes from the policy table in [`hindesk/policy.py`](hindesk/policy.py), so labels cannot contradict the policy |
+| Hardware | 4 CPU cores, 15 GB RAM, no GPU |
+| Time | 75 minutes for 2 passes over the data |
+| Loss on unseen messages | 3.18 before, 0.017 after |
+
+The training loop is plain PyTorch in [`scripts/train.py`](scripts/train.py). Two changes made CPU training practical: it
+computes output scores only for the answer tokens, and it turns off LoRA dropout, which had been taking up to half of each step.
+
+![Training](docs/screenshots/06_training.png)
+
+## The app
+
+| Return window closed | Payment taken, no order |
+|---|---|
+| ![Late return](docs/screenshots/02_late_return.png) | ![Payment](docs/screenshots/03_payment.png) |
+
+| Results | Every test answer, mistakes included |
+|---|---|
+| ![Results](docs/screenshots/04_results.png) | ![Answers](docs/screenshots/05_answers.png) |
+
+## Run it
+
+```bash
+git clone https://github.com/digvijay-data/hinglish-llm-finetuning && cd hinglish-llm-finetuning
+pip install -r requirements.txt
+streamlit run app/streamlit_app.py      # downloads Qwen3-0.6B (1.5 GB) the first time
+```
+
+Repeat the work:
+
+```bash
+python scripts/build_data.py                                   # build the data
+python scripts/train.py                                        # train the adapter, about 75 minutes
+python scripts/evaluate.py --name tuned                        # score it on the 209 messages
+pip install -r requirements-dev.txt && pytest                  # 34 tests, no model needed
+```
+
+Serve it as an API that works with the OpenAI SDK:
+
+```bash
+python scripts/export_gguf.py --llama-cpp ../llama.cpp         # one 639 MB file
+llama-server -m merged/hinglish-support-q8.gguf --jinja
+```
+
+The compressed 639 MB file scored 89% on the right action, the same as the full model within the margin of error.
+
+## Limits
+
+- **Test messages are mine, not from a real shop.** They are written separately from the training phrases, but one person
+  wrote both. Expect a lower score on real chats until some of them are added to the training data.
+- **13% of answers are wrong**, mostly from misreading the request: "wapas mangwa lo raste se" (cancel) was taken as a return.
+  The safety check cannot catch a misread request, because the action still fits the request the model thought it saw.
+- **Replies follow the trained wording.** The model fills in facts well but does not hold a long conversation: it answers
+  one message at a time.
+- **Roman script only.** Messages in Devanagari were not trained or tested.
+- **Orders are invented** and no real shop system is connected.
+- Speed was measured on one 4-core machine. The untrained short-prompt and fine-tuned rows ran in PyTorch in batches; the
+  other two ran in llama.cpp, 4 at a time. The fine-tuned model in llama.cpp took 0.7 seconds.
+
+## Project layout
+
+```
+hindesk/     policy, prompts, model loading, checks, safety guard
+scripts/     build data, train, evaluate, public benchmark, export
+data/        training data and hand-written dev and test messages
+adapter/     the trained weights (20 MB) and training log
+results/     every model answer on every test message
+app/         Streamlit demo
+```
+
+Code: [MIT](LICENSE). Qwen3 and Hinglish-TOP: Apache-2.0.
+
+Built by [Digvijay](https://github.com/digvijay-data).

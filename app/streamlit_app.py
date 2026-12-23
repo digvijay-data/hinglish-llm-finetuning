@@ -95,15 +95,18 @@ def try_page():
 
 def results_page():
     st.title("Results on 209 messages the model never saw")
-    st.write("Messages written by hand, separately from the training phrases. A message counts as fully correct only when "
-             "every check passes.")
+    st.write("Messages written by hand, separately from the training phrases. The numbers below are the share of messages where "
+             "the model picked the right action. Untrained models with a long prompt get the full rulebook and four examples.")
     data = results()
     shown = [k for k in NAMES if k in data]
     for col, k in zip(st.columns(len(shown)), shown):
-        col.metric(NAMES[k], f"{data[k]['scores']['fully_correct']['value']:.0%}", help="Fully correct answers", border=True)
+        col.metric(NAMES[k], f"{data[k]['scores']['action']['value']:.0%}", help="Right action", border=True)
     st.altair_chart(score_chart({k: data[k] for k in shown}), width="stretch")
     table = pd.DataFrame({NAMES[k]: {CHECKS[c]: f"{data[k]['scores'][c]['value']:.1%}" for c in CHECKS} for k in shown})
     st.dataframe(table, width="stretch")
+    st.caption("Fully correct means every check passes. The 4B model loses most of its points on one habit: it copies the order ID "
+               "from the order line even when the customer did not write one. Without that check it scores 74%, against 87% for "
+               "the trained model.")
 
 
 def answers_page():
@@ -124,7 +127,10 @@ def answers_page():
             left.json(r["expected"])
             right.markdown("Model")
             answer = parse(r["output"])
-            right.json(answer) if answer else right.code(r["output"], wrap_lines=True)
+            if answer:
+                right.json(answer)
+            else:
+                right.code(r["output"], wrap_lines=True)
             failed = [CHECKS[c] for c, ok in r["checks"].items() if not ok and c != "fully_correct"]
             if failed:
                 st.markdown("Failed: " + ", ".join(failed))
@@ -135,7 +141,7 @@ def training_page():
     log = json.loads((ROOT / "adapter/training_log.json").read_text())
     c = st.columns(4)
     c[0].metric("Training messages", f"{log['train_rows']:,}", border=True)
-    c[1].metric("Weights trained", f"{log['trainable_params'] / 1e6:.1f}M of 596M", border=True)
+    c[1].metric("Weights trained", f"{log['trainable_params'] / 596e6:.1%}", help="10.1M of 596M", border=True)
     c[2].metric("Time on 4 CPU cores", f"{log['minutes']:.0f} min", border=True)
     c[3].metric("GPU cost", "₹0", border=True)
     st.altair_chart(training_chart(log["history"]), width="stretch")

@@ -1,0 +1,20 @@
+{
+ "classic": {
+  "messages": 1000,
+  "accuracy": 0.837,
+  "accuracy_first_rows": 0.87,
+  "seconds": 16
+ },
+ "tuned": {
+  "messages": 1000,
+  "accuracy": 0.843,
+  "accuracy_first_rows": 0.87,
+  "seconds": 67
+ },
+ "base": {
+  "messages": 200,
+  "accuracy": 0.095,
+  "accuracy_first_rows": 0.095,
+  "seconds": 77
+ }
+}
