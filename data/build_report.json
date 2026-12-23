@@ -1,0 +1,116 @@
+{
+  "dev": {
+    "rows": 57,
+    "intents": {
+      "order_status": 6,
+      "cancel_order": 6,
+      "return_request": 6,
+      "exchange_request": 5,
+      "refund_status": 6,
+      "payment_issue": 5,
+      "damaged_or_wrong": 5,
+      "address_change": 5,
+      "invoice_request": 4,
+      "human_request": 4,
+      "other": 5
+    },
+    "languages": {
+      "hi": 55,
+      "en": 2
+    },
+    "actions": {
+      "share_status": 4,
+      "handover": 17,
+      "ask_order_id": 7,
+      "cancel_order": 2,
+      "refuse_at_door": 3,
+      "start_return": 3,
+      "deny_policy": 4,
+      "start_exchange": 3,
+      "share_refund": 4,
+      "update_address": 2,
+      "send_invoice": 3,
+      "none": 5
+    }
+  },
+  "test": {
+    "rows": 209,
+    "intents": {
+      "order_status": 23,
+      "cancel_order": 21,
+      "return_request": 21,
+      "exchange_request": 20,
+      "refund_status": 20,
+      "payment_issue": 18,
+      "damaged_or_wrong": 20,
+      "address_change": 20,
+      "invoice_request": 15,
+      "human_request": 14,
+      "other": 17
+    },
+    "languages": {
+      "hi": 194,
+      "en": 15
+    },
+    "actions": {
+      "share_status": 19,
+      "handover": 60,
+      "ask_order_id": 15,
+      "cancel_order": 10,
+      "refuse_at_door": 8,
+      "start_return": 12,
+      "deny_policy": 15,
+      "start_exchange": 13,
+      "share_refund": 16,
+      "update_address": 11,
+      "send_invoice": 13,
+      "none": 17
+    }
+  },
+  "train": {
+    "rows": 3000,
+    "intents": {
+      "damaged_or_wrong": 273,
+      "refund_status": 273,
+      "address_change": 273,
+      "order_status": 273,
+      "exchange_request": 273,
+      "cancel_order": 273,
+      "invoice_request": 272,
+      "payment_issue": 273,
+      "return_request": 273,
+      "other": 272,
+      "human_request": 272
+    },
+    "languages": {
+      "en": 430,
+      "hi": 2570
+    },
+    "actions": {
+      "handover": 955,
+      "share_refund": 220,
+      "update_address": 112,
+      "share_status": 424,
+      "ask_order_id": 200,
+      "cancel_order": 101,
+      "send_invoice": 229,
+      "start_return": 85,
+      "none": 272,
+      "deny_policy": 230,
+      "start_exchange": 84,
+      "refuse_at_door": 88
+    }
+  },
+  "training_phrases": 445,
+  "phrases_dropped_too_close_to_dev_or_test": [
+    "mujhe order nahi chahiye",
+    "{o} ka refund kab milega",
+    "refund ka status batao",
+    "refund initiate hua kya",
+    "address change karna hai",
+    "invoice chahiye",
+    "customer care number do",
+    "aaj mausam kaisa hai",
+    "ok thanks"
+  ]
+}

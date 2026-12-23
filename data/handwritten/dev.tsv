@@ -1,0 +1,57 @@
+order_status	SH	mera packet kidhar hai abhi
+order_status	OF	aaj kitne baje tak aa jayega
+order_status	DL	{o} late kyu ho raha hai itna
+order_status	DO	delivered likha hai par mila nahi mujhe
+order_status	NO	order ka update chahiye
+order_status	PK	bheja ki nahi abhi tak
+cancel_order	PL	ye order nahi chahiye mujhe
+cancel_order	PK	{o} ko cancel kar dena
+cancel_order	SH	cancel karna hai par shayad ship ho gaya
+cancel_order	OF	mat bhejna aaj, nahi lena
+cancel_order	NO	order cancel karwa do
+cancel_order	DL	time pe nahi aaya to ab cancel
+return_request	DO	isko wapas bhejna hai mujhe
+return_request	DO	{o} return lagao, achha nahi laga
+return_request	DC	return abhi bhi ho sakta hai kya
+return_request	NO	return karna tha ek cheez
+return_request	SH	aane ke baad return kar sakta hu?
+return_request	DO	cloth quality not good, take it back
+exchange_request	DO	ek size bada chahiye
+exchange_request	DO	{o} ko dusre size se badalna hai
+exchange_request	DC	exchange milega kya ab
+exchange_request	NO	size theek nahi hai badalna hai
+exchange_request	DO	medium ki jagah large de do
+refund_status	CA	refund kab tak milega
+refund_status	RP	{o} ka paisa abhi tak nahi aya
+refund_status	RD	refund aa gaya kya mera
+refund_status	NO	mere refund ka status kya hai
+refund_status	DO	refund nahi mila mujhe
+refund_status	CD	cancel ka paisa wapas aaya kya
+payment_issue	NO	account se paise gaye order nahi hua
+payment_issue	PL	do baar charge ho gaya
+payment_issue	SH	{o} prepaid tha par cod likha hai
+payment_issue	NO	payment fail hua par balance kam ho gaya
+payment_issue	PK	zyada amount kata hai
+damaged_or_wrong	DO	toota hua saman aaya hai
+damaged_or_wrong	DO	{o} me kuch aur hi nikla
+damaged_or_wrong	DC	ek item kam hai packet me
+damaged_or_wrong	DO	kapda phata hua hai
+damaged_or_wrong	DO	product kaam nahi kar raha
+address_change	PL	address change karna hai
+address_change	SH	{o} dusre address pe bhej sakte ho?
+address_change	PK	ghar ka number galat likh diya
+address_change	NO	delivery address badalna hai
+address_change	OF	aaj office pe deliver kar do
+invoice_request	DO	bill bhej do
+invoice_request	DC	{o} ka invoice chahiye
+invoice_request	NO	gst bill milega kya
+invoice_request	SH	invoice email pe chahiye
+human_request	NO	agent se baat karni hai
+human_request	DL	manager ko phone do
+human_request	DO	mujhe call kijiye
+human_request	SH	bot nahi insaan chahiye
+other	NO	hello ji
+other	DO	shukriya, achha laga product
+other	NO	kya aap jaipur me deliver karte ho
+other	SH	ok thanks
+other	NO	mausam kaisa hai aaj

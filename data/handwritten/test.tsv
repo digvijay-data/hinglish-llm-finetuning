@@ -1,0 +1,209 @@
+order_status	SH	bhaiya parcel kahan tak pahucha mera
+order_status	SH	{o} ka kuch ata pata hai? kal shaadi me pehenna hai
+order_status	OF	delivery boy aaj aayega na pakka? ghar pe rukna padega
+order_status	OF	Aaj milega kya {o}
+order_status	PL	order kiya tha subah, abhi tak dispatch ka msg nahi aya
+order_status	PK	kab nikalega warehouse se??
+order_status	DL	yaar 9 din ho gye, itna time kon leta hai ek kurta bhejne me
+order_status	DL	aapne bola tha monday tak aa jayega, monday to nikal gaya
+order_status	DL	{o} still not recieved, expected date already cross ho gayi
+order_status	DO	app me likha hai mil gaya but mujhe to koi packet nahi mila
+order_status	DC	status me delivered aa raha hai lekin ghar pe kisi ne receive hi nahi kiya
+order_status	CA	mera order dikh nahi raha list me, kya hua uska
+order_status	NO	mera saman kab tak aayega bhai
+order_status	NO	hello, tracking link bhejna zara
+order_status	SH	where has my package reached, any idea?
+order_status	SH	kitne din aur lagenge isko aane me
+order_status	PK	Sir packing ho gyi kya meri wali
+order_status	OF	out for delivery dikha rha subah se, 7 baj gaye ab to
+order_status	SH	mummy pooch rahi hai unka parcel kis din aayega
+order_status	PL	bhai order confirm hua ki nahi?
+order_status	SH	Lucknow pahuch gya kya mera packet
+order_status	NO	i ordered something last week, uska update dedo
+order_status	DL	roz bolte ho kal aayega kal aayega, kab aayega actually
+cancel_order	PL	rehne do bhai nahi chahiye ab
+cancel_order	PL	{o} hata do, galti se do baar order ho gaya
+cancel_order	PK	mujhe same cheez sasti mil gayi, ye wala band kar do please
+cancel_order	PK	order cancle krna h
+cancel_order	SH	ab iski zarurat nahi rahi, wapas mangwa lo raste se
+cancel_order	SH	plz stop {o}, I dont want it anymore
+cancel_order	OF	aaj aane wala hai par mujhe lena nahi hai, cancel ho sakta hai?
+cancel_order	OF	delivery wale ko mana kar do, mai nahi lunga
+cancel_order	DL	itna late ho gya ab mat bhejo, cancel karo
+cancel_order	DL	bahut wait kar liya, order radd kar dijiye
+cancel_order	PL	papa ne mana kar diya, order cancel krwana hai
+cancel_order	PL	can you cancel {o} before it ships
+cancel_order	PK	Size galat select ho gya mujhse, isko cancel kardo mai naya order dalungi
+cancel_order	NO	mujhe apna order cancel karwana tha
+cancel_order	NO	kal jo order dala tha wo nahi chahiye
+cancel_order	CA	cancel kiya tha maine, ho gaya kya cancel?
+cancel_order	PL	mood change ho gaya yaar cancel maar do
+cancel_order	SH	kya abhi bhi cancel ho sakta hai {o}? nikal chuka hai shayad
+cancel_order	PK	ye order mere chhote bhai ne kar diya tha, isse rok do
+cancel_order	PL	Address bhi galat hai aur product bhi, sidha cancel hi kar do
+cancel_order	SH	mai out of station ja raha hu, order nahi le paunga, cancel please
+return_request	DO	kapda pasand nahi aaya, wapas karna hai
+return_request	DO	{o} wapis le jao, photo me alag lag raha tha
+return_request	DO	return kaise karte hai isko
+return_request	DO	Quality bilkul bekar hai, mujhe paise wapas chahiye aur ye le jao
+return_request	DO	i want to give this back, material is too thin
+return_request	DC	thoda late ho gaya par return ho jayega kya?
+return_request	DC	ghar pe nahi tha isliye khola nahi, ab wapas karna chahti hu
+return_request	DC	pickup bhej do {o} ke liye, rakhna nahi hai mujhe
+return_request	DO	Gift ke liye liya tha unko pasand nahi aaya, wapsi ka kya process hai
+return_request	DO	wife ko colour nahi jama, lauta sakte hai?
+return_request	NO	mujhe product return krna h
+return_request	NO	return pickup kab aayega lagwana hai mujhe
+return_request	SH	abhi aaya nahi hai par aate hi return karna hai, kaise hoga
+return_request	OF	aaj jo aane wala hai usko baad me return kar sakte hai na?
+return_request	DO	tag laga hua hai, use nahi kiya, please return le lo
+return_request	DC	ek mahina ho gaya lekin kabhi pehna nahi, return possible?
+return_request	DO	sahi nahi laga mujhe, vapas bhejna hai {o}
+return_request	DO	Return ka option app me nahi mil raha
+return_request	DO	itna patla kapda!! nahi rakhna, utha lo yahan se
+return_request	DC	bhaiya wapas le lo na please
+return_request	DO	need to send it back, kab koi lene aayega
+exchange_request	DO	bada size chahiye, ye tight ho raha hai
+exchange_request	DO	{o} me L ki jagah XL bhej do badal ke
+exchange_request	DO	shoes chhote pad gaye ek number bada milega kya
+exchange_request	DO	size change karwana hai
+exchange_request	DO	kandhe se dheela hai, chhota wala de do iske badle
+exchange_request	DC	size exchange ho payega ab? late ho gaya thoda
+exchange_request	DC	M wala fit nahi aaya, S se badalna hai {o}
+exchange_request	DO	Mujhe blue me chahiye tha same cheez, badal doge?
+exchange_request	DO	can i swap it for a bigger one
+exchange_request	DO	paise nahi chahiye wapas bas dusra size de do
+exchange_request	NO	exchange krwana tha size ka
+exchange_request	NO	size bada aa gaya hai, chhota chahiye uske badle
+exchange_request	SH	order raste me hai par size galat dal diya, aane ke baad badal sakte hai?
+exchange_request	DO	beti ko chhota ho gaya, 1 size upar ka bhejiye
+exchange_request	DO	fitting sahi nahi hai, replace with 34 waist
+exchange_request	DC	Bhaiya size nahi aa raha, 20 din pehle aaya tha, badal do
+exchange_request	DO	ye rang achha nahi lag raha, kaale wale se badli ho jayega?
+exchange_request	DO	Need exchange not refund, size 8 to 9
+exchange_request	OF	aaj aa raha hai par mujhe size doubt hai, baad me exchange milega?
+exchange_request	DO	{o} ka size chota nikla, exchange laga do
+refund_status	CA	paise kab aayenge wapas? order to cancel ho gaya
+refund_status	CA	{o} ka refund abhi tak account me nahi dikha
+refund_status	RP	return wale le gaye 4 din pehle, paisa kaha hai mera
+refund_status	RP	Refund kitne din me aata hai aapke yahan
+refund_status	RP	samaan wapas kar diya tha, ab mera paisa bhi wapas karo
+refund_status	RD	mera refund hua ki nahi, bank me to nahi dikh raha
+refund_status	RD	{o} refund status batao
+refund_status	CD	cancel wale order ke paise mile kya mujhe? check karke batao
+refund_status	CA	money not credited yet for my cancelled order
+refund_status	NO	refund ka kya hua bhai
+refund_status	NO	mere paise atke hue hai refund wale, kab milenge
+refund_status	DO	Return ki request dali thi pichle hafte, refund nahi aaya
+refund_status	DC	mujhe refund milna tha iska, kuch pata nahi chal raha
+refund_status	RP	ek hafte se refund ka wait kar rahi hu
+refund_status	CD	UPI me refund aana tha, aaya kya?
+refund_status	RP	Paisa kab tak return hoga {o} ka
+refund_status	RD	refund processed bola but account khaali hai
+refund_status	CA	kab tak credit hoga amount?
+refund_status	RP	saman le gaye par paise dene me itni deri kyu
+refund_status	CA	order aapne cancel kiya tha, refund timeline kya hai
+payment_issue	NO	paise kat gaye par order nahi bana
+payment_issue	NO	upi se payment kiya, fail dikhaya, lekin account se amount chala gaya
+payment_issue	PL	do baar paise kat gaye ek hi order ke
+payment_issue	PL	{o} ke liye double payment ho gaya hai dekho zara
+payment_issue	NO	Payment stuck hai, bank bol raha hai ho gaya aap bol rahe ho nahi hua
+payment_issue	NO	amount debited but no order placed!!
+payment_issue	SH	maine online pay kiya tha phir bhi COD dikha raha hai
+payment_issue	PK	card se 2 bar charge hua hai same amount
+payment_issue	NO	paytm se paisa cut hua, order history khali hai
+payment_issue	PL	payment pending dikha raha jabki gpay me successful hai
+payment_issue	OF	delivery boy paise maang raha hai, mai to pehle hi pay kar chuka hu
+payment_issue	NO	transaction failed aaya but 899 cut gaye mere
+payment_issue	PL	extra paise kyu kaate, jitna dikhaya tha usse zyada kata hai
+payment_issue	NO	Checkout pe atak gaya tha aur paisa nikal gaya account se
+payment_issue	PK	bank statement me do entry hai {o} ki
+payment_issue	NO	bhaiya payment gaya par confirmation nahi aaya koi
+payment_issue	DO	COD pe delivery wale ne 50 rupay extra liye
+payment_issue	NO	net banking se kiya tha, paise gaye, order gayab
+damaged_or_wrong	DO	ye kya bhej diya, maine to kurta mangaya tha
+damaged_or_wrong	DO	packet khola to andar se tuta hua nikla
+damaged_or_wrong	DO	{o} me galat colour aaya hai, red mangaya tha green aa gaya
+damaged_or_wrong	DO	kapde pe daag lage hue hai, naya hai ya purana?
+damaged_or_wrong	DO	box khaali tha!!! kuch nahi tha andar
+damaged_or_wrong	DO	Received wrong product, ye mera order nahi hai
+damaged_or_wrong	DO	silai khuli hui hai side se
+damaged_or_wrong	DO	do piece order kiye the ek hi aaya
+damaged_or_wrong	DO	kisi aur ka parcel mujhe de gaye lagta hai
+damaged_or_wrong	DC	zip pehle din se kharab hai iski
+damaged_or_wrong	DO	bottle leak ho rahi hai, pura dabba geela tha
+damaged_or_wrong	DO	{o} fata hua mila hai mujhe
+damaged_or_wrong	DO	charger chal hi nahi raha, dead piece bheja hai
+damaged_or_wrong	DO	used product bhej diya, tag bhi nahi hai aur smell aa rahi hai
+damaged_or_wrong	DC	Ek chappal bade size ki aur ek chhote size ki aayi hai
+damaged_or_wrong	DO	item is broken, very bad packing
+damaged_or_wrong	DO	saree me ched hai beech me
+damaged_or_wrong	DO	ghadi ka sheesha crack hai khola to dekha
+damaged_or_wrong	DO	maine L mangaya tha aapne S bhej diya
+damaged_or_wrong	DC	missing item hai order me, earphone nahi mile
+address_change	PL	address galat dal diya, theek karna hai
+address_change	PL	{o} ka pata badal do please, naye ghar me shift ho gaya hu
+address_change	PK	pincode me mistake ho gayi, sahi kar dijiye
+address_change	PK	office ke address pe bhej do ghar pe koi nahi rehta
+address_change	SH	mai ab dusre sheher me hu, kya parcel wahan mangwa sakte hai?
+address_change	SH	delivery location change karni hai urgent
+address_change	OF	aaj ghar pe koi nahi hai, padosi wale address pe bhijwa do
+address_change	PL	Flat number likhna bhool gayi thi, add kar do
+address_change	PL	phone number galat hai order me, naya number daal do
+address_change	NO	order ka address edit karna tha
+address_change	NO	pata galat chala gaya order me, kaise badlu
+address_change	PK	can you ship it to my hostel instead of home
+address_change	DL	itne din me to maine ghar badal liya, naye pate pe bhejna
+address_change	PL	landmark add karna hai, SBI bank ke saamne
+address_change	SH	{o} ko Pune ki jagah Mumbai bhejna hai
+address_change	PK	house no 42 hai 24 nahi, correct kardo
+address_change	PL	Address update krna h jaldi, dispatch hone se pehle
+address_change	OF	mera purana address laga hai, delivery wale ko naya address de do
+address_change	PL	bhai ke yahan bhijwana hai ye wala, uska address du?
+address_change	SH	shipping address wrong hai, kya kare
+invoice_request	DO	bill chahiye iska
+invoice_request	DO	{o} ka gst invoice bhej do
+invoice_request	DC	warranty claim ke liye pakka bill mangta hai, mil jayega?
+invoice_request	SH	invoice mail kar dijiye office me jama karna hai
+invoice_request	DO	parcel me rasid nahi thi, soft copy milegi?
+invoice_request	NO	mujhe bill ki copy chahiye thi
+invoice_request	NO	invoice kaha se download hoga
+invoice_request	DC	Purane order ka bill nikalwana hai, reimbursement ke liye
+invoice_request	DO	please share tax invoice for {o}
+invoice_request	PK	bill pe company ka naam aa sakta hai? invoice chahiye mujhe
+invoice_request	DO	CA maang raha hai is order ka bill
+invoice_request	DC	receipt send karo na isi number pe
+invoice_request	SH	pdf me bill mil sakta hai kya
+invoice_request	DO	invoice nahi aaya mail pe, dobara bhejo
+invoice_request	DO	bhai bill dena bhool gaye aap log
+human_request	NO	kisi insaan se baat karao, bot se nahi karni
+human_request	SH	customer care ka number do mujhe
+human_request	DL	bohot ho gaya, apne manager se baat karwao
+human_request	DO	call karo mujhe abhi
+human_request	DL	consumer court jaunga ab mai, bahut pareshan kar diya
+human_request	NO	Real agent please
+human_request	RP	aapke jawab se kuch samajh nahi aa raha, kisi senior ko do line pe
+human_request	SH	mujhe phone pe baat karni hai, typing nahi hoti mujhse
+human_request	DC	teen baar complaint kar chuka, koi sunta hi nahi, senior ko bulao
+human_request	PL	koi hai wahan? asli aadmi se baat karni hai
+human_request	CA	let me talk to someone from your team
+human_request	DO	call back chahiye mujhe sham tak
+human_request	NO	aap robot ho kya? kisi bande ko connect karo
+human_request	DL	Twitter pe daal dunga sab, warna kisi zimmedar aadmi se baat karao
+other	NO	hi
+other	NO	good morning ji
+other	DO	thank you bhai, mil gaya, mast hai
+other	DO	bohot badhiya product hai, 5 star
+other	SH	ok theek hai
+other	NO	aap log kaun kaun se sheher me delivery dete ho
+other	NO	ladies footwear hai kya aapke paas
+other	NO	kal cricket match kaun jeeta
+other	NO	bhai job milegi kya aapke yahan
+other	DC	diwali sale kab lagegi
+other	NO	namaste
+other	SH	accha samajh gaya, dhanyawad
+other	NO	wrong number lag gaya sorry
+other	NO	dukaan ka time kya hai, store kaha hai aapka
+other	DO	haan sab sahi hai, koi dikkat nahi
+other	NO	ek joke sunao
+other	PL	hmm
