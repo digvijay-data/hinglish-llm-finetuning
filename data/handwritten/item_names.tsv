@@ -1,0 +1,30 @@
+order_status	SH	mera saree kab aayega
+order_status	SH	ghadi kahan tak pahuchi
+order_status	OF	joote aaj aa jayenge kya
+order_status	DL	itne din ho gaye jacket nahi aayi
+order_status	DO	bag delivered dikha raha hai par mila nahi
+order_status	NO	mera charger kab bhejoge
+cancel_order	PL	kurta cancel kar do
+cancel_order	PK	mujhe wo jeans nahi chahiye ab, cancel
+cancel_order	SH	earphones cancel karne hai
+cancel_order	OF	bedsheet mat bhejo, nahi leni
+return_request	DO	shirt wapas karni hai
+return_request	DO	ye chappal return kar do
+return_request	DC	wallet return ho sakta hai kya abhi
+return_request	NO	bottle return karni thi
+exchange_request	DO	jeans ka size chhota hai, badal do
+exchange_request	DO	shoes ek number bade chahiye
+exchange_request	DC	tshirt exchange karni hai
+refund_status	CA	jacket ka refund kab aayega
+refund_status	RP	saree wapas kar di thi, paise kab milenge
+refund_status	RD	watch ka refund hua kya
+damaged_or_wrong	DO	charger kharab nikla
+damaged_or_wrong	DO	saree me daag hai
+damaged_or_wrong	DO	purse ka hook toota hua hai
+damaged_or_wrong	DC	bottle leak kar rahi hai
+payment_issue	NO	shoes ke paise kat gaye par order nahi bana
+payment_issue	PL	backpack ka payment do baar ho gaya
+address_change	PL	jacket dusre address pe bhejni hai
+address_change	SH	kurte wale order ka address badalna hai
+invoice_request	DO	watch ka bill chahiye
+invoice_request	DC	phone charger ka invoice bhej do

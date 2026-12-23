@@ -1,10 +1,16 @@
-"""Phrase banks for training messages. {o} = order ID, {n} = a number of days.
+"""Phrase banks for training messages. {o} = order ID, {n} = a number of days, {i} = what the customer calls the item.
 
 The hand-written dev and test messages live in data/handwritten and are never copied from here.
 """
 
 HINGLISH = {
-    "order_status": """mera order kab aayega
+    "order_status": """mera {i} kab tak milega
+{i} kahan hai mera
+mera {i} abhi tak nahi aaya
+{i} ki delivery kab hogi
+{i} ka status batao
+{n} din ho gaye {i} nahi mila
+mera order kab aayega
 order kahan hai mera
 mera order {o} kahan tak aaya
 {o} ka status batao
@@ -46,7 +52,12 @@ har baar delivery ki date aage badha dete ho
 {o} ek hi jagah atka hua hai {n} din se
 order ka kya scene hai
 function hai ghar me, tab tak aa jayega kya order""",
-    "cancel_order": """order cancel karna hai
+    "cancel_order": """{i} cancel karna hai
+{i} nahi chahiye mujhe
+{i} ka order cancel karo
+{i} galti se order ho gaya, cancel karo
+ab {i} nahi lena mujhe
+order cancel karna hai
 mera order cancel kar do
 {o} cancel karo
 {o} cancel kar dijiye please
@@ -83,7 +94,12 @@ mehnga lag raha hai, nahi lena, order hata do
 nahi chahiye bhai, cancel
 paise nahi hai abhi, order cancel kar do
 iske badle dusra order karunga, ye cancel karo""",
-    "return_request": """return karna hai
+    "return_request": """{i} return karna hai
+{i} pasand nahi aaya, wapas karna hai
+mujhe {i} wapas karna hai
+{i} achha nahi hai, return kar lo
+{i} ka return kab tak ho sakta hai
+return karna hai
 mujhe ye product return karna hai
 {o} return karna hai
 return kaise kare
@@ -120,7 +136,12 @@ packet khola bhi nahi hai, return karna hai
 behen ko achha nahi laga, return karna hai
 return lagwa do bhai
 material bahut halka hai, nahi chahiye, wapas lo""",
-    "exchange_request": """exchange karna hai
+    "exchange_request": """{i} exchange karna hai
+{i} chhota hai, bada bhejo
+{i} fit nahi aaya, size badal do
+{i} dusre colour me chahiye, badal do
+{i} ka size badalna hai mujhe
+exchange karna hai
 size exchange karna hai
 {o} exchange karna hai
 size chhota hai, bada bhej do
@@ -155,7 +176,11 @@ exchange request lagao
 replace karke large size bhejo
 S size aaya pehenne me chhota hai, M chahiye
 pet pe tang hai, badal ke bada do""",
-    "refund_status": """refund kab aayega
+    "refund_status": """{i} ka refund nahi aaya
+{i} return kiya tha, refund kab milega
+{i} cancel kiya tha, paise nahi aaye
+{i} ke paise wapas kab aayenge
+refund kab aayega
 mera refund kahan hai
 {o} ka refund kab milega
 refund nahi aaya abhi tak
@@ -190,7 +215,10 @@ bank me check kiya, refund nahi hai
 cancel order ka amount wapas aaya kya
 returned order ka refund check karo
 refund atka hua hai mera""",
-    "payment_issue": """payment kat gaya par order nahi hua
+    "payment_issue": """{i} ka payment ho gaya par order confirm nahi hua
+{i} ke paise do baar kat gaye
+{i} order karte waqt paisa kat gaya, order nahi hua
+payment kat gaya par order nahi hua
 paise kat gaye lekin order nahi dikh raha
 account se paise kat gaye, order fail ho gaya
 do baar payment ho gaya
@@ -222,7 +250,13 @@ net banking se payment kiya, order nahi bana
 mera paisa kat gaya bhai, order kahan hai koi order hi nahi bana
 {o} ka paisa de chuka hu phir bhi unpaid dikha raha hai
 emi do baar kat gayi""",
-    "damaged_or_wrong": """tuta hua product mila
+    "damaged_or_wrong": """{i} tuta hua aaya hai
+{i} kharab hai
+{i} chal nahi raha
+{i} mangaya tha kuch aur aa gaya
+{i} me problem hai, kharab piece hai
+{i} phata hua mila
+tuta hua product mila
 product damaged aaya hai
 galat product bhej diya
 {o} me galat item aaya hai
@@ -260,7 +294,10 @@ kaam nahi karta ye, kharab nikla
 mere order me dusri cheez aa gayi
 chhed hai kapde me
 saaman adhura aaya hai""",
-    "address_change": """address change karna hai
+    "address_change": """{i} ka address badalna hai
+{i} dusri jagah bhejna hai, address badlo
+{i} ghar ki jagah office bhej do
+address change karna hai
 {o} ka address badal do
 delivery address galat hai
 address galat daal diya maine
@@ -294,7 +331,10 @@ hostel ke address pe mangwana hai
 contact number update karna hai delivery ke liye
 aaj ghar band hai, dusre address pe de do
 receiver ka naam aur address badal do""",
-    "invoice_request": """invoice chahiye
+    "invoice_request": """{i} ka bill bhejo
+{i} ka invoice chahiye mujhe
+{i} ka gst bill chahiye
+invoice chahiye
 bill bhejo mera
 {o} ka bill chahiye
 {o} ka invoice bhejo
@@ -347,7 +387,10 @@ team me se kisi ko bolo mujhe call kare
 bohot gussa aa raha hai, manager kahan hai
 police complaint karunga, baat karao kisi se
 owner ka number do""",
-    "other": """hello
+    "other": """{i} hai kya aapke paas
+{i} ka price kya hai
+{i} bahut achha hai, thank you
+hello
 hii
 namaste ji
 hey bhai
@@ -394,7 +437,9 @@ kya aap order gift wrap karte ho""",
 }
 
 ENGLISH = {
-    "order_status": """where is my order
+    "order_status": """where is my {i}
+my {i} has not arrived
+where is my order
 when will {o} be delivered
 my order has not arrived yet
 order is late, any update
@@ -402,25 +447,29 @@ it shows delivered but I never got it
 please share tracking for my order
 {n} days and still no delivery
 has my order shipped""",
-    "cancel_order": """I want to cancel my order
+    "cancel_order": """cancel my {i} order
+I want to cancel my order
 please cancel {o}
 cancel it, ordered by mistake
 don't send it, I changed my mind
 how do I cancel my order
 I no longer need this order""",
-    "return_request": """I want to return this product
+    "return_request": """I want to return the {i}
+I want to return this product
 please arrange a return for {o}
 how do I return it, I did not like it
 not as shown in the photo, want to return
 can I still return this
 take this back please""",
-    "exchange_request": """I want to exchange the size
+    "exchange_request": """exchange the {i} for a bigger size
+I want to exchange the size
 please exchange {o} for a larger size
 too small, need one size up
 can I get another colour instead
 it does not fit, please replace the size
 exchange for medium please""",
-    "refund_status": """where is my refund
+    "refund_status": """refund for the {i} not received
+where is my refund
 refund for {o} not received
 when will I get my money back for the cancelled order
 I returned it {n} days ago, no refund yet
@@ -432,7 +481,9 @@ payment done but order not confirmed
 charged twice for {o}
 payment failed but amount was debited
 I already paid online but he is asking for cash""",
-    "damaged_or_wrong": """I got the wrong item
+    "damaged_or_wrong": """the {i} is damaged
+{i} stopped working
+I got the wrong item
 product is damaged
 {o} arrived broken
 one item is missing from the box
@@ -443,7 +494,8 @@ wrong address on {o}, please update
 please deliver to my office address
 change the pincode for my order
 update my phone number on the order""",
-    "invoice_request": """please send the invoice
+    "invoice_request": """send me the bill for the {i}
+please send the invoice
 I need the bill for {o}
 need a GST invoice
 where can I download the invoice
@@ -461,4 +513,14 @@ do you have winter jackets
 what are your store timings
 great product, loved it
 who won the match""",
+}
+
+# What customers call each item. The shop's own name ("Silk Saree") is only one of them.
+ITEM_WORDS = {
+    "Cotton Kurta": ["kurta", "cotton kurta", "kurte"], "Running Shoes": ["shoes", "joote", "juta", "running shoes"],
+    "Silk Saree": ["saree", "sari", "silk saree"], "Denim Jeans": ["jeans", "pant"], "Wrist Watch": ["watch", "ghadi"],
+    "Bluetooth Earphones": ["earphones", "earphone", "bluetooth"], "Steel Bottle": ["bottle", "steel bottle"],
+    "Leather Wallet": ["wallet", "purse"], "Printed Bedsheet": ["bedsheet", "chadar"], "Kids T-Shirt": ["tshirt", "t-shirt"],
+    "Kolhapuri Chappal": ["chappal", "kolhapuri"], "Phone Charger": ["charger", "phone charger"], "Backpack": ["bag", "backpack"],
+    "Winter Jacket": ["jacket"], "Formal Shirt": ["shirt", "formal shirt"], "Handbag": ["handbag", "purse", "bag"],
 }

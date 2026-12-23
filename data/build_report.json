@@ -67,46 +67,80 @@
       "none": 17
     }
   },
+  "item_names": {
+    "rows": 30,
+    "intents": {
+      "order_status": 6,
+      "cancel_order": 4,
+      "return_request": 4,
+      "exchange_request": 3,
+      "refund_status": 3,
+      "damaged_or_wrong": 4,
+      "payment_issue": 2,
+      "address_change": 2,
+      "invoice_request": 2
+    },
+    "languages": {
+      "hi": 30
+    },
+    "actions": {
+      "share_status": 3,
+      "handover": 8,
+      "ask_order_id": 2,
+      "cancel_order": 2,
+      "refuse_at_door": 2,
+      "start_return": 2,
+      "deny_policy": 3,
+      "start_exchange": 2,
+      "share_refund": 3,
+      "update_address": 1,
+      "send_invoice": 2
+    }
+  },
   "train": {
     "rows": 3000,
     "intents": {
-      "damaged_or_wrong": 273,
-      "refund_status": 273,
-      "address_change": 273,
-      "order_status": 273,
       "exchange_request": 273,
       "cancel_order": 273,
+      "refund_status": 273,
+      "damaged_or_wrong": 273,
+      "order_status": 273,
+      "address_change": 273,
       "invoice_request": 272,
-      "payment_issue": 273,
-      "return_request": 273,
+      "human_request": 272,
       "other": 272,
-      "human_request": 272
+      "return_request": 273,
+      "payment_issue": 273
     },
     "languages": {
-      "en": 430,
-      "hi": 2570
+      "hi": 2552,
+      "en": 448
     },
     "actions": {
-      "handover": 955,
-      "share_refund": 220,
-      "update_address": 112,
-      "share_status": 424,
-      "ask_order_id": 200,
-      "cancel_order": 101,
-      "send_invoice": 229,
-      "start_return": 85,
+      "share_status": 427,
+      "cancel_order": 104,
+      "share_refund": 225,
+      "handover": 959,
+      "deny_policy": 231,
+      "ask_order_id": 190,
+      "send_invoice": 230,
+      "update_address": 114,
       "none": 272,
-      "deny_policy": 230,
-      "start_exchange": 84,
-      "refuse_at_door": 88
+      "start_return": 90,
+      "refuse_at_door": 86,
+      "start_exchange": 72
     }
   },
-  "training_phrases": 445,
+  "training_phrases": 493,
   "phrases_dropped_too_close_to_dev_or_test": [
+    "mera {i} kab tak milega",
     "mujhe order nahi chahiye",
+    "{i} pasand nahi aaya, wapas karna hai",
+    "refund kab aayega",
     "{o} ka refund kab milega",
     "refund ka status batao",
     "refund initiate hua kya",
+    "do baar payment ho gaya",
     "address change karna hai",
     "invoice chahiye",
     "customer care number do",

@@ -63,12 +63,12 @@ class Order:
                 f"status: {self.status} | {extra}")
 
 
-def random_order(state: str, rng: random.Random, order_id: str | None = None) -> Order:
+def random_order(state: str, rng: random.Random, order_id: str | None = None, item: str = "") -> Order:
     if state == "NO":
         return Order("NO")
     pay = ("UPI", "Card") if state in ("CA", "CD") else ("UPI", "Card", "COD")
     return Order(
-        state, order_id or f"OD{rng.randint(10000, 99999)}", rng.choice(ITEMS), str(rng.randint(19, 399) * 10 + 9),
+        state, order_id or f"OD{rng.randint(10000, 99999)}", item or rng.choice(ITEMS), str(rng.randint(19, 399) * 10 + 9),
         rng.choice(pay), f"{rng.randint(1, 28)} {rng.choice(MONTHS)}",
     )
 

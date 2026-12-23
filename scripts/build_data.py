@@ -1,6 +1,6 @@
 """Build train/dev/test files.
 
-Train: phrase banks + spelling noise. Dev and test: hand-written messages. Any training message that is
+Train: phrase banks + spelling noise. Dev, test and item_names: hand-written messages. Any training message that is
 close to a dev or test message is dropped, and the count goes into data/build_report.json.
 """
 
@@ -36,7 +36,7 @@ AFTER = [" please", " bhai", " jaldi", " na", " ji", "??", "!!", " yaar", " sir"
 
 
 def words(text):
-    return set(re.findall(r"[a-z]+", text.lower().replace("{o}", ""))) - {"bhai", "please", "hai", "h", "ka", "ko", "mera"}
+    return set(re.findall(r"[a-z]+", text.lower().replace("{o}", "").replace("{i}", ""))) - {"bhai", "please", "hai", "h", "ka", "ko", "mera"}
 
 
 def too_close(a, b):
@@ -84,10 +84,23 @@ def natural_state(intent, message, rng):
     }[intent])
 
 
-def make_row(intent, state, template, rng, lang, message=None):
+def name_item(template, rng):
+    """Customers write "saree", not "order". Fill {i}, and swap a general word for the item in some messages."""
+    item = rng.choice(list(phrases.ITEM_WORDS))
+    word = rng.choice(phrases.ITEM_WORDS[item])
+    if "{i}" in template:
+        return template.replace("{i}", word), item
+    if rng.random() < 0.25:
+        swapped = re.sub(r"\b(parcel|product|packet|saaman|samaan|saman)\b", word, template, count=1)
+        if swapped != template:
+            return swapped, item
+    return template, ""
+
+
+def make_row(intent, state, template, rng, lang, message=None, item=""):
     oid = f"OD{rng.randint(10000, 99999)}"
     message = (message or template).replace("{o}", oid).replace("{O}", oid)
-    order = random_order(state, rng, oid if order_ids(message) else None)
+    order = random_order(state, rng, oid if order_ids(message) else None, item)
     action = decide(intent, state)
     return {
         "message": message, "facts": order.facts(), "state": state, "lang": lang,
@@ -99,7 +112,7 @@ def make_row(intent, state, template, rng, lang, message=None):
 def main():
     rng = random.Random(7)
     out, held, report = {}, [], {}
-    for split in ("dev", "test"):
+    for split in ("dev", "test", "item_names"):
         rows = []
         for line in (ROOT / f"data/handwritten/{split}.tsv").read_text(encoding="utf-8").splitlines():
             intent, state, message = line.split("\t")
@@ -121,9 +134,10 @@ def main():
         intent = INTENTS[len(rows) % len(INTENTS)]
         lang = "en" if rng.random() < 0.15 else "hi"
         template = rng.choice(banks[lang, intent])
-        message = noisy(template, rng).replace("{O}", "{o}").replace("{n}", str(rng.randint(2, 15)))
+        text, item = name_item(template, rng)
+        message = noisy(text, rng).replace("{O}", "{o}").replace("{n}", str(rng.randint(2, 15)))
         message = message.replace("{N}", str(rng.randint(2, 15)))
-        row = make_row(intent, natural_state(intent, template, rng), template, rng, lang, message)
+        row = make_row(intent, natural_state(intent, template, rng), template, rng, lang, message, item)
         key = (row["message"], row["state"])
         if key in seen and rng.random() < 0.9:
             continue
