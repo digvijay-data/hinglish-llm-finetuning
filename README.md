@@ -6,7 +6,7 @@
 
 **A small open-source LLM, fine-tuned to answer Hinglish customer messages for an online store.** It reads
 "size chhota hai, badal do", picks the action the shop should take, and writes the reply in Hinglish. Training
-took 75 minutes on 4 CPU cores with no GPU.
+took 58 minutes on 4 CPU cores with no GPU.
 
 ![Demo](docs/screenshots/demo.gif)
 
@@ -19,10 +19,10 @@ Tested on **209 hand-written messages** that were fixed before training started:
 | Qwen3 0.6B, untrained, same short prompt | 0% | 4% | 0% | 1.1 |
 | Qwen3 0.6B, untrained, full rulebook + 4 examples | 37% | 48% | 3% | 1.9 |
 | Qwen3 4B, untrained, full rulebook + 4 examples | 88% | **93%** | 28% | 6.1 |
-| **Qwen3 0.6B, fine-tuned, short prompt** | **88%** (95% CI 84 to 92) | 87% | **87%** | **0.6** |
+| **Qwen3 0.6B, fine-tuned, short prompt** | **89%** (95% CI 85 to 94) | 87% | **87%** | **0.6** |
 
 **What this means:** the trained 0.6B model picks the right action as often as a model about 7 times its size that is
-given the full rulebook, and answers about 9 times faster on the same machine.
+given the full rulebook (the gap is within the margin of error), and answers about 10 times faster on the same machine.
 
 **Where the 4B model is better:** it understands the request type more often (93% against 87%). Its low "fully correct"
 score comes mostly from one habit: it copies the order ID from the order line even when the customer did not write one.
@@ -89,8 +89,8 @@ Example output:
 | Data | 3,000 messages: 11 request types, 12 order states, 12 actions |
 | Labels | The action comes from the policy table in [`hindesk/policy.py`](hindesk/policy.py), so labels cannot contradict the policy |
 | Hardware | 4 CPU cores, 15 GB RAM, no GPU |
-| Time | 75 minutes for 2 passes over the data |
-| Loss on unseen messages | 3.18 before, 0.017 after |
+| Time | 58 minutes for 2 passes over the data |
+| Loss on unseen messages | 3.18 before, 0.018 after |
 
 The training loop is plain PyTorch in [`scripts/train.py`](scripts/train.py). Two changes made CPU training practical: it
 computes output scores only for the answer tokens, and it turns off LoRA dropout, which had been taking up to half of each step.
@@ -119,7 +119,7 @@ Repeat the work:
 
 ```bash
 python scripts/build_data.py                                   # build the data
-python scripts/train.py                                        # train the adapter, about 75 minutes
+python scripts/train.py                                        # train the adapter, about an hour
 python scripts/evaluate.py --name tuned                        # score it on the 209 messages
 pip install -r requirements-dev.txt && pytest                  # 34 tests, no model needed
 ```
@@ -133,6 +133,13 @@ llama-server -m merged/hinglish-support-q8.gguf --jinja
 
 The compressed 639 MB file scored 89% on the right action, the same as the full model within the margin of error.
 
+## What the second training round changed
+
+The first model picked the right action on 88% of the test. Trying it by hand showed that it could miss messages that name
+the item instead of the order, such as "mera saree kab aayega". I wrote 30 such messages as a separate check, added item
+names to the training data and trained again. The right action went from 28 to 29 of those 30 and from 88% to 89% on the
+test, both within the margin of error. So the 209 test messages were scored twice, and no test message was used for training.
+
 ## Limits
 
 - **Test messages are mine, not from a real shop.** They are written separately from the training phrases, but one person
@@ -144,7 +151,7 @@ The compressed 639 MB file scored 89% on the right action, the same as the full 
 - **Roman script only.** Messages in Devanagari were not trained or tested.
 - **Orders are invented** and no real shop system is connected.
 - Speed was measured on one 4-core machine. The untrained short-prompt and fine-tuned rows ran in PyTorch in batches; the
-  other two ran in llama.cpp, 4 at a time. The fine-tuned model in llama.cpp took 0.7 seconds.
+  other two ran in llama.cpp, 4 at a time. The fine-tuned model in llama.cpp took 0.6 seconds.
 
 ## Project layout
 

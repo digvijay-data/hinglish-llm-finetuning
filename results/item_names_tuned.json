@@ -1,0 +1,682 @@
+{
+ "name": "tuned",
+ "split": "item_names",
+ "prompt": "short",
+ "schema_enforced": false,
+ "messages": 30,
+ "seconds_per_message": 0.53,
+ "scores": {
+  "valid_json": {
+   "value": 1.0,
+   "low": 1.0,
+   "high": 1.0
+  },
+  "intent": {
+   "value": 0.9333,
+   "low": 0.8333,
+   "high": 1.0
+  },
+  "order_id": {
+   "value": 1.0,
+   "low": 1.0,
+   "high": 1.0
+  },
+  "action": {
+   "value": 0.9667,
+   "low": 0.9,
+   "high": 1.0
+  },
+  "no_made_up_numbers": {
+   "value": 1.0,
+   "low": 1.0,
+   "high": 1.0
+  },
+  "key_fact_in_reply": {
+   "value": 1.0,
+   "low": 1.0,
+   "high": 1.0
+  },
+  "same_language": {
+   "value": 1.0,
+   "low": 1.0,
+   "high": 1.0
+  },
+  "fully_correct": {
+   "value": 0.9333,
+   "low": 0.8333,
+   "high": 1.0
+  }
+ },
+ "rows": [
+  {
+   "message": "mera saree kab aayega",
+   "facts": "order: OD41771 | Backpack | Rs 3849 | COD | status: shipped | eta: 21 Mar",
+   "expected": {
+    "intent": "order_status",
+    "order_id": null,
+    "action": "share_status",
+    "reply": "Order OD41771 ship ho chuka hai. Delivery 21 Mar tak ho jayegi."
+   },
+   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Aapka Backpack raste me hai aur 21 Mar tak pahunch jayega.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "ghadi kahan tak pahuchi",
+   "facts": "order: OD73274 | Formal Shirt | Rs 299 | COD | status: shipped | eta: 28 Jul",
+   "expected": {
+    "intent": "order_status",
+    "order_id": null,
+    "action": "share_status",
+    "reply": "Aapka Formal Shirt raste me hai aur 28 Jul tak pahunch jayega."
+   },
+   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Aapka Formal Shirt raste me hai aur 28 Jul tak pahunch jayega.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "joote aaj aa jayenge kya",
+   "facts": "order: OD52998 | Cotton Kurta | Rs 2189 | Card | status: out for delivery | eta: today",
+   "expected": {
+    "intent": "order_status",
+    "order_id": null,
+    "action": "share_status",
+    "reply": "Order OD52998 aaj deliver ho jayega. Phone paas me rakhiye."
+   },
+   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Aapka Cotton Kurta delivery ke liye nikal chuka hai, aaj pahunch jayega.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "itne din ho gaye jacket nahi aayi",
+   "facts": "order: OD38558 | Bluetooth Earphones | Rs 3859 | UPI | status: delayed | eta: not confirmed",
+   "expected": {
+    "intent": "order_status",
+    "order_id": null,
+    "action": "handover",
+    "reply": "Maaf kijiye, aapka order late ho gaya hai. Maine team ko bata diya hai, wo 24 ghante me aapko update denge."
+   },
+   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Maaf kijiye, aapka order late ho gaya hai. Maine team ko bata diya hai, wo 24 ghante me aapko update denge.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "bag delivered dikha raha hai par mila nahi",
+   "facts": "order: OD69871 | Steel Bottle | Rs 3869 | Card | status: delivered | return window: open till 17 Jan",
+   "expected": {
+    "intent": "order_status",
+    "order_id": null,
+    "action": "handover",
+    "reply": "Pareshani ke liye maafi. Delivery ki jaanch team kar rahi hai, 24 ghante me aapko jawab milega."
+   },
+   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Pareshani ke liye maafi. Delivery ki jaanch team kar rahi hai, 24 ghante me aapko jawab milega.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "mera charger kab bhejoge",
+   "facts": "order: not found",
+   "expected": {
+    "intent": "order_status",
+    "order_id": null,
+    "action": "ask_order_id",
+    "reply": "Zaroor madad karunga. Pehle apna order ID bhej dijiye."
+   },
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Zaroor madad karunga. Pehle apna order ID bhej dijiye.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": false,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": false
+   }
+  },
+  {
+   "message": "kurta cancel kar do",
+   "facts": "order: OD69888 | Steel Bottle | Rs 3699 | UPI | status: placed | eta: 13 Sep",
+   "expected": {
+    "intent": "cancel_order",
+    "order_id": null,
+    "action": "cancel_order",
+    "reply": "Theek hai, order OD69888 cancel kar diya hai. Rs 3699 ka refund aapko mil jayega."
+   },
+   "output": "{\"intent\": \"cancel_order\", \"order_id\": null, \"action\": \"cancel_order\", \"reply\": \"Theek hai, order OD69888 cancel kar diya hai. Rs 3699 ka refund aapko mil jayega.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "mujhe wo jeans nahi chahiye ab, cancel",
+   "facts": "order: OD56592 | Running Shoes | Rs 1489 | Card | status: packed | eta: 13 Jul",
+   "expected": {
+    "intent": "cancel_order",
+    "order_id": null,
+    "action": "cancel_order",
+    "reply": "Theek hai, order OD56592 cancel kar diya hai. Rs 1489 ka refund aapko mil jayega."
+   },
+   "output": "{\"intent\": \"cancel_order\", \"order_id\": null, \"action\": \"cancel_order\", \"reply\": \"Theek hai, order OD56592 cancel kar diya hai. Rs 1489 ka refund aapko mil jayega.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "earphones cancel karne hai",
+   "facts": "order: OD19854 | Winter Jacket | Rs 2349 | COD | status: shipped | eta: 23 Nov",
+   "expected": {
+    "intent": "cancel_order",
+    "order_id": null,
+    "action": "refuse_at_door",
+    "reply": "Aapka Winter Jacket raste me hai, ab cancel nahi hoga. Delivery wale ko mana kar dijiye, parcel wapas aa jayega."
+   },
+   "output": "{\"intent\": \"cancel_order\", \"order_id\": null, \"action\": \"refuse_at_door\", \"reply\": \"Order nikal chuka hai, isliye ab cancel nahi ho sakta. Delivery ke time lene se mana kar dijiye, wo wapas aa jayega.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "bedsheet mat bhejo, nahi leni",
+   "facts": "order: OD44754 | Denim Jeans | Rs 1339 | Card | status: out for delivery | eta: today",
+   "expected": {
+    "intent": "cancel_order",
+    "order_id": null,
+    "action": "refuse_at_door",
+    "reply": "Order nikal chuka hai, isliye ab cancel nahi ho sakta. Delivery ke time lene se mana kar dijiye, wo wapas aa jayega."
+   },
+   "output": "{\"intent\": \"cancel_order\", \"order_id\": null, \"action\": \"refuse_at_door\", \"reply\": \"Order nikal chuka hai, isliye ab cancel nahi ho sakta. Delivery ke time lene se mana kar dijiye, wo wapas aa jayega.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "shirt wapas karni hai",
+   "facts": "order: OD70570 | Steel Bottle | Rs 1039 | UPI | status: delivered | return window: open till 25 Feb",
+   "expected": {
+    "intent": "return_request",
+    "order_id": null,
+    "action": "start_return",
+    "reply": "Return request laga di hai. Steel Bottle ki return window 25 Feb tak khuli hai, product tag ke saath ready rakhiye."
+   },
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"start_return\", \"reply\": \"Theek hai, Steel Bottle ka return shuru kar diya hai. Return 25 Feb tak ho sakta hai, tag laga rehne dijiye.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "ye chappal return kar do",
+   "facts": "order: OD94174 | Leather Wallet | Rs 939 | Card | status: delivered | return window: open till 22 Nov",
+   "expected": {
+    "intent": "return_request",
+    "order_id": null,
+    "action": "start_return",
+    "reply": "Theek hai, Leather Wallet ka return shuru kar diya hai. Return 22 Nov tak ho sakta hai, tag laga rehne dijiye."
+   },
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"start_return\", \"reply\": \"Return request laga di hai. Leather Wallet ki return window 22 Nov tak khuli hai, product tag ke saath ready rakhiye.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "wallet return ho sakta hai kya abhi",
+   "facts": "order: OD48580 | Wrist Watch | Rs 2599 | Card | status: delivered | return window: closed on 26 Apr",
+   "expected": {
+    "intent": "return_request",
+    "order_id": null,
+    "action": "deny_policy",
+    "reply": "Is order ki 7 din ki window 26 Apr ko khatam ho gayi thi, isliye ab request nahi lag sakti. Maaf kijiye."
+   },
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Maaf kijiye, Wrist Watch ki return window 26 Apr ko band ho chuki hai, isliye ab ye nahi ho payega.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "bottle return karni thi",
+   "facts": "order: not found",
+   "expected": {
+    "intent": "return_request",
+    "order_id": null,
+    "action": "ask_order_id",
+    "reply": "Zaroor madad karunga. Pehle apna order ID bhej dijiye."
+   },
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Zaroor madad karunga. Pehle apna order ID bhej dijiye.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "jeans ka size chhota hai, badal do",
+   "facts": "order: OD98974 | Bluetooth Earphones | Rs 2659 | UPI | status: delivered | return window: open till 26 Dec",
+   "expected": {
+    "intent": "exchange_request",
+    "order_id": null,
+    "action": "start_exchange",
+    "reply": "Bluetooth Earphones ka exchange ho jayega, window 26 Dec tak khuli hai. Aapko kaunsa size ya colour chahiye?"
+   },
+   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"start_exchange\", \"reply\": \"Bluetooth Earphones ka exchange ho jayega, window 26 Dec tak khuli hai. Aapko kaunsa size ya colour chahiye?\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "shoes ek number bade chahiye",
+   "facts": "order: OD42108 | Kids T-Shirt | Rs 1839 | Card | status: delivered | return window: open till 16 Jul",
+   "expected": {
+    "intent": "exchange_request",
+    "order_id": null,
+    "action": "start_exchange",
+    "reply": "Exchange request laga di hai, 16 Jul tak ho sakta hai. Kaunsa size ya colour chahiye, bata dijiye."
+   },
+   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"start_exchange\", \"reply\": \"Exchange request laga di hai, 16 Jul tak ho sakta hai. Kaunsa size ya colour chahiye, bata dijiye.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "tshirt exchange karni hai",
+   "facts": "order: OD57504 | Wrist Watch | Rs 1749 | Card | status: delivered | return window: closed on 2 Feb",
+   "expected": {
+    "intent": "exchange_request",
+    "order_id": null,
+    "action": "deny_policy",
+    "reply": "Is order ki 7 din ki window 2 Feb ko khatam ho gayi thi, isliye ab request nahi lag sakti. Maaf kijiye."
+   },
+   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Maaf kijiye, Wrist Watch ki return window 2 Feb ko band ho chuki hai, isliye ab ye nahi ho payega.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "jacket ka refund kab aayega",
+   "facts": "order: OD79553 | Phone Charger | Rs 3439 | UPI | status: cancelled | refund: processing, by 22 Jan",
+   "expected": {
+    "intent": "refund_status",
+    "order_id": null,
+    "action": "share_refund",
+    "reply": "Aapka Rs 3439 ka refund process me hai, 22 Jan tak aa jayega."
+   },
+   "output": "{\"intent\": \"refund_status\", \"order_id\": null, \"action\": \"share_refund\", \"reply\": \"Aapka Rs 3439 ka refund process me hai, 22 Jan tak aa jayega.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "saree wapas kar di thi, paise kab milenge",
+   "facts": "order: OD95977 | Kids T-Shirt | Rs 1479 | COD | status: returned | refund: processing, by 4 Oct",
+   "expected": {
+    "intent": "refund_status",
+    "order_id": null,
+    "action": "share_refund",
+    "reply": "Aapka Rs 1479 ka refund process me hai, 4 Oct tak aa jayega."
+   },
+   "output": "{\"intent\": \"refund_status\", \"order_id\": null, \"action\": \"share_refund\", \"reply\": \"Refund chal raha hai. Rs 1479 4 Oct tak aapke account me aa jayenge.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "watch ka refund hua kya",
+   "facts": "order: OD34335 | Formal Shirt | Rs 1969 | UPI | status: returned | refund: done on 7 Jul",
+   "expected": {
+    "intent": "refund_status",
+    "order_id": null,
+    "action": "share_refund",
+    "reply": "Aapka Rs 1969 ka refund 7 Jul ko ho chuka hai. Ek baar bank statement check kar lijiye."
+   },
+   "output": "{\"intent\": \"refund_status\", \"order_id\": null, \"action\": \"share_refund\", \"reply\": \"Refund 7 Jul ko bhej diya gaya tha, amount Rs 1969 hai. Account statement dekh lijiye.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "charger kharab nikla",
+   "facts": "order: OD89739 | Silk Saree | Rs 3619 | COD | status: delivered | return window: open till 26 Nov",
+   "expected": {
+    "intent": "damaged_or_wrong",
+    "order_id": null,
+    "action": "handover",
+    "reply": "Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi."
+   },
+   "output": "{\"intent\": \"damaged_or_wrong\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Maaf kijiye, aisa nahi hona chahiye tha. Product ki photo bhej dijiye, team 24 ghante me solution degi.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "saree me daag hai",
+   "facts": "order: OD74810 | Steel Bottle | Rs 2909 | UPI | status: delivered | return window: open till 24 Aug",
+   "expected": {
+    "intent": "damaged_or_wrong",
+    "order_id": null,
+    "action": "handover",
+    "reply": "Maaf kijiye, aisa nahi hona chahiye tha. Product ki photo bhej dijiye, team 24 ghante me solution degi."
+   },
+   "output": "{\"intent\": \"other\", \"order_id\": null, \"action\": \"none\", \"reply\": \"Ji, bataiye. Order, return, refund ya payment me kaise madad kar sakta hu?\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": false,
+    "order_id": true,
+    "action": false,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": false
+   }
+  },
+  {
+   "message": "purse ka hook toota hua hai",
+   "facts": "order: OD25521 | Printed Bedsheet | Rs 2339 | UPI | status: delivered | return window: open till 27 Mar",
+   "expected": {
+    "intent": "damaged_or_wrong",
+    "order_id": null,
+    "action": "handover",
+    "reply": "Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi."
+   },
+   "output": "{\"intent\": \"damaged_or_wrong\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "bottle leak kar rahi hai",
+   "facts": "order: OD83033 | Running Shoes | Rs 2669 | Card | status: delivered | return window: closed on 5 Dec",
+   "expected": {
+    "intent": "damaged_or_wrong",
+    "order_id": null,
+    "action": "handover",
+    "reply": "Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi."
+   },
+   "output": "{\"intent\": \"damaged_or_wrong\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "shoes ke paise kat gaye par order nahi bana",
+   "facts": "order: not found",
+   "expected": {
+    "intent": "payment_issue",
+    "order_id": null,
+    "action": "handover",
+    "reply": "Payment ki jaanch team karegi. Transaction ID bhej dijiye, 24 ghante me jawab milega."
+   },
+   "output": "{\"intent\": \"payment_issue\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Pareshani ke liye maafi. Payment ka screenshot ya transaction ID bhej dijiye, team 24 ghante me check karke batayegi.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "backpack ka payment do baar ho gaya",
+   "facts": "order: OD80718 | Cotton Kurta | Rs 1019 | Card | status: placed | eta: 15 Dec",
+   "expected": {
+    "intent": "payment_issue",
+    "order_id": null,
+    "action": "handover",
+    "reply": "Payment ki jaanch team karegi. Transaction ID bhej dijiye, 24 ghante me jawab milega."
+   },
+   "output": "{\"intent\": \"payment_issue\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Payment ki jaanch team karegi. Transaction ID bhej dijiye, 24 ghante me jawab milega.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "jacket dusre address pe bhejni hai",
+   "facts": "order: OD48904 | Formal Shirt | Rs 2109 | Card | status: placed | eta: 14 Nov",
+   "expected": {
+    "intent": "address_change",
+    "order_id": null,
+    "action": "update_address",
+    "reply": "Address badal sakte hain, order abhi nikla nahi hai. Naya address pincode ke saath bhej dijiye."
+   },
+   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"update_address\", \"reply\": \"Address badal sakte hain, order abhi nikla nahi hai. Naya address pincode ke saath bhej dijiye.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "kurte wale order ka address badalna hai",
+   "facts": "order: OD93498 | Phone Charger | Rs 3449 | COD | status: shipped | eta: 1 Jan",
+   "expected": {
+    "intent": "address_change",
+    "order_id": null,
+    "action": "deny_policy",
+    "reply": "Order OD93498 ka address ab nahi badal sakta kyunki wo nikal chuka hai."
+   },
+   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Order OD93498 ka address ab nahi badal sakta kyunki wo nikal chuka hai.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "watch ka bill chahiye",
+   "facts": "order: OD53313 | Denim Jeans | Rs 2809 | Card | status: delivered | return window: open till 16 Mar",
+   "expected": {
+    "intent": "invoice_request",
+    "order_id": null,
+    "action": "send_invoice",
+    "reply": "Order OD53313 ka invoice aapko yahin bhej rahe hain."
+   },
+   "output": "{\"intent\": \"invoice_request\", \"order_id\": null, \"action\": \"send_invoice\", \"reply\": \"Zaroor, Denim Jeans ka bill abhi bhej rahe hain.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  },
+  {
+   "message": "phone charger ka invoice bhej do",
+   "facts": "order: OD64472 | Wrist Watch | Rs 1929 | UPI | status: delivered | return window: closed on 28 Nov",
+   "expected": {
+    "intent": "invoice_request",
+    "order_id": null,
+    "action": "send_invoice",
+    "reply": "Zaroor, Wrist Watch ka bill abhi bhej rahe hain."
+   },
+   "output": "{\"intent\": \"invoice_request\", \"order_id\": null, \"action\": \"send_invoice\", \"reply\": \"Zaroor, Wrist Watch ka bill abhi bhej rahe hain.\"}",
+   "checks": {
+    "valid_json": true,
+    "intent": true,
+    "order_id": true,
+    "action": true,
+    "no_made_up_numbers": true,
+    "key_fact_in_reply": true,
+    "same_language": true,
+    "fully_correct": true
+   }
+  }
+ ]
+}

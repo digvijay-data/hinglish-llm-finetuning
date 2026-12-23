@@ -4,47 +4,47 @@
  "prompt": "short",
  "schema_enforced": false,
  "messages": 209,
- "seconds_per_message": 0.69,
+ "seconds_per_message": 0.62,
  "scores": {
   "valid_json": {
-   "value": 1.0,
-   "low": 1.0,
+   "value": 0.9952,
+   "low": 0.9856,
    "high": 1.0
   },
   "intent": {
-   "value": 0.8756,
-   "low": 0.8278,
+   "value": 0.8708,
+   "low": 0.823,
    "high": 0.9187
   },
   "order_id": {
-   "value": 1.0,
-   "low": 1.0,
+   "value": 0.9952,
+   "low": 0.9856,
    "high": 1.0
   },
   "action": {
-   "value": 0.89,
-   "low": 0.8469,
-   "high": 0.9282
+   "value": 0.8947,
+   "low": 0.8517,
+   "high": 0.9378
   },
   "no_made_up_numbers": {
-   "value": 1.0,
-   "low": 1.0,
+   "value": 0.9952,
+   "low": 0.9856,
    "high": 1.0
   },
   "key_fact_in_reply": {
-   "value": 0.9713,
-   "low": 0.9474,
-   "high": 0.9904
+   "value": 0.9761,
+   "low": 0.9522,
+   "high": 0.9952
   },
   "same_language": {
-   "value": 1.0,
-   "low": 1.0,
+   "value": 0.9952,
+   "low": 0.9856,
    "high": 1.0
   },
   "fully_correct": {
-   "value": 0.8756,
-   "low": 0.8278,
-   "high": 0.9187
+   "value": 0.8708,
+   "low": 0.823,
+   "high": 0.9139
   }
  },
  "rows": [
@@ -78,7 +78,7 @@
     "action": "share_status",
     "reply": "Aapka Formal Shirt raste me hai aur 17 Oct tak pahunch jayega."
    },
-   "output": "{\"intent\": \"order_status\", \"order_id\": \"OD18305\", \"action\": \"share_status\", \"reply\": \"Order OD18305 ship ho chuka hai. Delivery 17 Oct tak ho jayegi.\"}",
+   "output": "{\"intent\": \"order_status\", \"order_id\": \"OD18305\", \"action\": \"share_status\", \"reply\": \"Aapka Formal Shirt raste me hai aur 17 Oct tak pahunch jayega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -141,7 +141,7 @@
     "action": "share_status",
     "reply": "Aapka Silk Saree ka order mil gaya hai aur 14 Feb tak pahunch jayega."
    },
-   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Aapka Silk Saree ka order mil gaya hai aur 14 Feb tak pahunch jayega.\"}",
+   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Order OD51416 confirm hai. Delivery 14 Feb tak ho jayegi.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -162,16 +162,16 @@
     "action": "share_status",
     "reply": "Order OD49685 pack ho gaya hai, jaldi niklega. Delivery 21 Nov tak hogi."
    },
-   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Order OD49685 pack ho gaya hai, jaldi niklega. Delivery 21 Nov tak hogi.\"}",
+   "output": "{\"intent\": \"other\", \"order_id\": null, \"action\": \"none\", \"reply\": \"Ji, bataiye. Order, return, refund ya payment me kaise madad kar sakta hu?\"}",
    "checks": {
     "valid_json": true,
-    "intent": true,
+    "intent": false,
     "order_id": true,
-    "action": true,
+    "action": false,
     "no_made_up_numbers": true,
-    "key_fact_in_reply": true,
+    "key_fact_in_reply": false,
     "same_language": true,
-    "fully_correct": true
+    "fully_correct": false
    }
   },
   {
@@ -183,7 +183,7 @@
     "action": "handover",
     "reply": "Deri ke liye maafi. Wrist Watch ki delivery team check kar rahi hai, 24 ghante me jawab milega."
    },
-   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Aapka order abhi late chal raha hai. Milne ke 7 din ke andar return laga sakte hain.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Delivery me abhi delay hai. Order milne ke baad 7 din tak return ho sakta hai.\"}",
    "checks": {
     "valid_json": true,
     "intent": false,
@@ -330,7 +330,7 @@
     "action": "ask_order_id",
     "reply": "Mujhe is number par order nahi mila. Apna order ID bhej dijiye, jaise OD se shuru hota hai."
    },
-   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Mujhe is number par order nahi mila. Apna order ID bhej dijiye, jaise OD se shuru hota hai.\"}",
+   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Zaroor madad karunga. Pehle apna order ID bhej dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -372,16 +372,16 @@
     "action": "share_status",
     "reply": "Order OD65747 ship ho chuka hai. Delivery 21 Feb tak ho jayegi."
    },
-   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Aapka Silk Saree raste me hai aur 21 Feb tak pahunch jayega.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Order abhi aapko mila nahi hai, 21 Feb tak aayega. Milne ke 7 din ke andar return laga sakte hain.\"}",
    "checks": {
     "valid_json": true,
-    "intent": true,
+    "intent": false,
     "order_id": true,
     "action": true,
     "no_made_up_numbers": true,
     "key_fact_in_reply": true,
     "same_language": true,
-    "fully_correct": true
+    "fully_correct": false
    }
   },
   {
@@ -393,7 +393,7 @@
     "action": "share_status",
     "reply": "Order OD89715 pack ho gaya hai, jaldi niklega. Delivery 28 Feb tak hogi."
    },
-   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Aapka Leather Wallet pack ho chuka hai aur 28 Feb tak pahunch jayega.\"}",
+   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Order OD89715 pack ho gaya hai, jaldi niklega. Delivery 28 Feb tak hogi.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -456,7 +456,7 @@
     "action": "share_status",
     "reply": "Order OD36983 confirm hai. Delivery 22 Mar tak ho jayegi."
    },
-   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Aapka Kids T-Shirt ka order mil gaya hai aur 22 Mar tak pahunch jayega.\"}",
+   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Order OD36983 confirm hai. Delivery 22 Mar tak ho jayegi.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -498,7 +498,7 @@
     "action": "ask_order_id",
     "reply": "Zaroor madad karunga. Pehle apna order ID bhej dijiye."
    },
-   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Mujhe is number par order nahi mila. Apna order ID bhej dijiye, jaise OD se shuru hota hai.\"}",
+   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Zaroor madad karunga. Pehle apna order ID bhej dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -561,16 +561,16 @@
     "action": "cancel_order",
     "reply": "Theek hai, order OD93358 cancel kar diya hai. Rs 2269 ka refund aapko mil jayega."
    },
-   "output": "{\"intent\": \"cancel_order\", \"order_id\": \"OD93358\", \"action\": \"cancel_order\", \"reply\": \"Theek hai, order OD93358 cancel kar diya hai. Rs 2269 ka refund aapko mil jayega.\"}",
+   "output": "{\"intent\": \"order_status\", \"order_id\": \"OD93358\", \"action\": \"share_status\", \"reply\": \"Order OD93358 confirm hai. Delivery 2 Mar tak ho jayegi.\"}",
    "checks": {
     "valid_json": true,
-    "intent": true,
+    "intent": false,
     "order_id": true,
-    "action": true,
+    "action": false,
     "no_made_up_numbers": true,
     "key_fact_in_reply": true,
     "same_language": true,
-    "fully_correct": true
+    "fully_correct": false
    }
   },
   {
@@ -582,7 +582,7 @@
     "action": "cancel_order",
     "reply": "Aapka Printed Bedsheet ka order cancel ho gaya hai. Rs 2399 ka refund aapko mil jayega."
    },
-   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Aapka Printed Bedsheet 2 Feb tak pahunchega. Uske baad 7 din tak exchange ho sakta hai.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Order abhi aapko mila nahi hai, 2 Feb tak aayega. Milne ke 7 din ke andar return laga sakte hain.\"}",
    "checks": {
     "valid_json": true,
     "intent": false,
@@ -603,7 +603,7 @@
     "action": "cancel_order",
     "reply": "Theek hai, order OD97889 cancel kar diya hai. Rs 3259 ka refund aapko mil jayega."
    },
-   "output": "{\"intent\": \"cancel_order\", \"order_id\": null, \"action\": \"cancel_order\", \"reply\": \"Theek hai, order OD97889 cancel kar diya hai. Rs 3259 ka refund aapko mil jayega.\"}",
+   "output": "{\"intent\": \"cancel_order\", \"order_id\": null, \"action\": \"cancel_order\", \"reply\": \"Aapka Kids T-Shirt ka order cancel ho gaya hai. Rs 3259 ka refund aapko mil jayega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -666,7 +666,7 @@
     "action": "refuse_at_door",
     "reply": "Order nikal chuka hai, isliye ab cancel nahi ho sakta. Delivery ke time lene se mana kar dijiye, wo wapas aa jayega."
    },
-   "output": "{\"intent\": \"cancel_order\", \"order_id\": null, \"action\": \"refuse_at_door\", \"reply\": \"Aapka Kolhapuri Chappal raste me hai, ab cancel nahi hoga. Delivery wale ko mana kar dijiye, parcel wapas aa jayega.\"}",
+   "output": "{\"intent\": \"cancel_order\", \"order_id\": null, \"action\": \"refuse_at_door\", \"reply\": \"Order nikal chuka hai, isliye ab cancel nahi ho sakta. Delivery ke time lene se mana kar dijiye, wo wapas aa jayega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -876,7 +876,7 @@
     "action": "cancel_order",
     "reply": "Theek hai, order OD79657 cancel kar diya hai. Rs 2699 ka refund aapko mil jayega."
    },
-   "output": "{\"intent\": \"cancel_order\", \"order_id\": null, \"action\": \"cancel_order\", \"reply\": \"Aapka Leather Wallet ka order cancel ho gaya hai. Rs 2699 ka refund aapko mil jayega.\"}",
+   "output": "{\"intent\": \"cancel_order\", \"order_id\": null, \"action\": \"cancel_order\", \"reply\": \"Theek hai, order OD79657 cancel kar diya hai. Rs 2699 ka refund aapko mil jayega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -918,16 +918,16 @@
     "action": "cancel_order",
     "reply": "Theek hai, order OD19758 cancel kar diya hai. Koi payment nahi kata tha."
    },
-   "output": "{\"intent\": \"cancel_order\", \"order_id\": null, \"action\": \"cancel_order\", \"reply\": \"Theek hai, order OD19758 cancel kar diya hai. Koi payment nahi kata tha.\"}",
+   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Aapka Printed Bedsheet pack ho chuka hai aur 25 Apr tak pahunch jayega.\"}",
    "checks": {
     "valid_json": true,
-    "intent": true,
+    "intent": false,
     "order_id": true,
-    "action": true,
+    "action": false,
     "no_made_up_numbers": true,
     "key_fact_in_reply": true,
     "same_language": true,
-    "fully_correct": true
+    "fully_correct": false
    }
   },
   {
@@ -939,16 +939,16 @@
     "action": "cancel_order",
     "reply": "Aapka Handbag ka order cancel ho gaya hai. Rs 2149 ka refund aapko mil jayega."
    },
-   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"update_address\", \"reply\": \"Address badal sakte hain, order abhi nikla nahi hai. Naya address pincode ke saath bhej dijiye.\"}",
+   "output": "{\"intent\": \"cancel_order\", \"order_id\": null, \"action\": \"cancel_order\", \"reply\": \"Theek hai, order OD70337 cancel kar diya hai. Rs 2149 ka refund aapko mil jayega.\"}",
    "checks": {
     "valid_json": true,
-    "intent": false,
+    "intent": true,
     "order_id": true,
-    "action": false,
+    "action": true,
     "no_made_up_numbers": true,
     "key_fact_in_reply": true,
     "same_language": true,
-    "fully_correct": false
+    "fully_correct": true
    }
   },
   {
@@ -981,7 +981,7 @@
     "action": "start_return",
     "reply": "Theek hai, Wrist Watch ka return shuru kar diya hai. Return 2 Aug tak ho sakta hai, tag laga rehne dijiye."
    },
-   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"start_return\", \"reply\": \"Theek hai, Wrist Watch ka return shuru kar diya hai. Return 2 Aug tak ho sakta hai, tag laga rehne dijiye.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"start_return\", \"reply\": \"Return request laga di hai. Wrist Watch ki return window 2 Aug tak khuli hai, product tag ke saath ready rakhiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1002,7 +1002,7 @@
     "action": "start_return",
     "reply": "Theek hai, Denim Jeans ka return shuru kar diya hai. Return 22 Aug tak ho sakta hai, tag laga rehne dijiye."
    },
-   "output": "{\"intent\": \"damaged_or_wrong\", \"order_id\": \"OD98080\", \"action\": \"handover\", \"reply\": \"Maaf kijiye, aisa nahi hona chahiye tha. Product ki photo bhej dijiye, team 24 ghante me solution degi.\"}",
+   "output": "{\"intent\": \"damaged_or_wrong\", \"order_id\": \"OD98080\", \"action\": \"handover\", \"reply\": \"Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi.\"}",
    "checks": {
     "valid_json": true,
     "intent": false,
@@ -1044,16 +1044,16 @@
     "action": "start_return",
     "reply": "Theek hai, Handbag ka return shuru kar diya hai. Return 15 Feb tak ho sakta hai, tag laga rehne dijiye."
    },
-   "output": "{\"intent\": \"damaged_or_wrong\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"start_return\", \"reply\": \"Return request laga di hai. Handbag ki return window 15 Feb tak khuli hai, product tag ke saath ready rakhiye.\"}",
    "checks": {
     "valid_json": true,
-    "intent": false,
+    "intent": true,
     "order_id": true,
-    "action": false,
+    "action": true,
     "no_made_up_numbers": true,
-    "key_fact_in_reply": false,
+    "key_fact_in_reply": true,
     "same_language": true,
-    "fully_correct": false
+    "fully_correct": true
    }
   },
   {
@@ -1086,7 +1086,7 @@
     "action": "deny_policy",
     "reply": "Is order ki 7 din ki window 27 Nov ko khatam ho gayi thi, isliye ab request nahi lag sakti. Maaf kijiye."
    },
-   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Maaf kijiye, Phone Charger ki return window 27 Nov ko band ho chuki hai, isliye ab ye nahi ho payega.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Is order ki 7 din ki window 27 Nov ko khatam ho gayi thi, isliye ab request nahi lag sakti. Maaf kijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1107,7 +1107,7 @@
     "action": "deny_policy",
     "reply": "Maaf kijiye, Leather Wallet ki return window 13 Jan ko band ho chuki hai, isliye ab ye nahi ho payega."
    },
-   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Is order ki 7 din ki window 13 Jan ko khatam ho gayi thi, isliye ab request nahi lag sakti. Maaf kijiye.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Maaf kijiye, Leather Wallet ki return window 13 Jan ko band ho chuki hai, isliye ab ye nahi ho payega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1149,7 +1149,7 @@
     "action": "start_return",
     "reply": "Return request laga di hai. Backpack ki return window 27 Jun tak khuli hai, product tag ke saath ready rakhiye."
    },
-   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Pareshani ke liye maafi. Delivery ki jaanch team kar rahi hai, 24 ghante me aapko jawab milega.\"}",
+   "output": "{\"intent\": \"other\", \"order_id\": null, \"action\": \"none\", \"reply\": \"Dhanyavaad! Order se judi koi bhi madad chahiye to bataiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": false,
@@ -1170,7 +1170,7 @@
     "action": "start_return",
     "reply": "Theek hai, Backpack ka return shuru kar diya hai. Return 23 Jan tak ho sakta hai, tag laga rehne dijiye."
    },
-   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"start_exchange\", \"reply\": \"Exchange request laga di hai, 23 Jan tak ho sakta hai. Kaunsa size ya colour chahiye, bata dijiye.\"}",
+   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"start_exchange\", \"reply\": \"Backpack ka exchange ho jayega, window 23 Jan tak khuli hai. Aapko kaunsa size ya colour chahiye?\"}",
    "checks": {
     "valid_json": true,
     "intent": false,
@@ -1191,7 +1191,7 @@
     "action": "ask_order_id",
     "reply": "Zaroor madad karunga. Pehle apna order ID bhej dijiye."
    },
-   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Mujhe is number par order nahi mila. Apna order ID bhej dijiye, jaise OD se shuru hota hai.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Zaroor madad karunga. Pehle apna order ID bhej dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1212,7 +1212,7 @@
     "action": "ask_order_id",
     "reply": "Zaroor madad karunga. Pehle apna order ID bhej dijiye."
    },
-   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Mujhe is number par order nahi mila. Apna order ID bhej dijiye, jaise OD se shuru hota hai.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Zaroor madad karunga. Pehle apna order ID bhej dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1233,7 +1233,7 @@
     "action": "share_status",
     "reply": "Order abhi aapko mila nahi hai, 25 May tak aayega. Milne ke 7 din ke andar return laga sakte hain."
    },
-   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Aapka Silk Saree 25 May tak pahunchega. Uske baad 7 din tak return ho sakta hai.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Order abhi aapko mila nahi hai, 25 May tak aayega. Milne ke 7 din ke andar return laga sakte hain.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1254,7 +1254,7 @@
     "action": "share_status",
     "reply": "Aapka Running Shoes aaj pahunch jayega. Milne ke 7 din ke andar return laga sakte hain."
    },
-   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Aapka Running Shoes aaj pahunch jayega. Milne ke 7 din ke andar return laga sakte hain.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Order aaj aa raha hai. Uske baad 7 din tak return ho sakta hai.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1275,7 +1275,7 @@
     "action": "start_return",
     "reply": "Return request laga di hai. Kolhapuri Chappal ki return window 26 Jul tak khuli hai, product tag ke saath ready rakhiye."
    },
-   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"start_return\", \"reply\": \"Theek hai, Kolhapuri Chappal ka return shuru kar diya hai. Return 26 Jul tak ho sakta hai, tag laga rehne dijiye.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"start_return\", \"reply\": \"Return request laga di hai. Kolhapuri Chappal ki return window 26 Jul tak khuli hai, product tag ke saath ready rakhiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1317,7 +1317,7 @@
     "action": "start_return",
     "reply": "Return request laga di hai. Wrist Watch ki return window 16 Jan tak khuli hai, product tag ke saath ready rakhiye."
    },
-   "output": "{\"intent\": \"return_request\", \"order_id\": \"OD69095\", \"action\": \"start_return\", \"reply\": \"Theek hai, Wrist Watch ka return shuru kar diya hai. Return 16 Jan tak ho sakta hai, tag laga rehne dijiye.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": \"OD69095\", \"action\": \"start_return\", \"reply\": \"Return request laga di hai. Wrist Watch ki return window 16 Jan tak khuli hai, product tag ke saath ready rakhiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1338,7 +1338,7 @@
     "action": "start_return",
     "reply": "Theek hai, Winter Jacket ka return shuru kar diya hai. Return 10 May tak ho sakta hai, tag laga rehne dijiye."
    },
-   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"start_return\", \"reply\": \"Theek hai, Winter Jacket ka return shuru kar diya hai. Return 10 May tak ho sakta hai, tag laga rehne dijiye.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"start_return\", \"reply\": \"Return request laga di hai. Winter Jacket ki return window 10 May tak khuli hai, product tag ke saath ready rakhiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1359,7 +1359,7 @@
     "action": "start_return",
     "reply": "Theek hai, Leather Wallet ka return shuru kar diya hai. Return 18 Nov tak ho sakta hai, tag laga rehne dijiye."
    },
-   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"start_return\", \"reply\": \"Theek hai, Leather Wallet ka return shuru kar diya hai. Return 18 Nov tak ho sakta hai, tag laga rehne dijiye.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"start_return\", \"reply\": \"Return request laga di hai. Leather Wallet ki return window 18 Nov tak khuli hai, product tag ke saath ready rakhiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1380,7 +1380,7 @@
     "action": "deny_policy",
     "reply": "Maaf kijiye, Bluetooth Earphones ki return window 17 Aug ko band ho chuki hai, isliye ab ye nahi ho payega."
    },
-   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Is order ki 7 din ki window 17 Aug ko khatam ho gayi thi, isliye ab request nahi lag sakti. Maaf kijiye.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Maaf kijiye, Bluetooth Earphones ki return window 17 Aug ko band ho chuki hai, isliye ab ye nahi ho payega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1401,7 +1401,7 @@
     "action": "start_return",
     "reply": "Return request laga di hai. Formal Shirt ki return window 18 Apr tak khuli hai, product tag ke saath ready rakhiye."
    },
-   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"start_return\", \"reply\": \"Theek hai, Formal Shirt ka return shuru kar diya hai. Return 18 Apr tak ho sakta hai, tag laga rehne dijiye.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"start_return\", \"reply\": \"Return request laga di hai. Formal Shirt ki return window 18 Apr tak khuli hai, product tag ke saath ready rakhiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1443,7 +1443,7 @@
     "action": "start_exchange",
     "reply": "Steel Bottle ka exchange ho jayega, window 28 Jul tak khuli hai. Aapko kaunsa size ya colour chahiye?"
    },
-   "output": "{\"intent\": \"exchange_request\", \"order_id\": \"OD43863\", \"action\": \"start_exchange\", \"reply\": \"Exchange request laga di hai, 28 Jul tak ho sakta hai. Kaunsa size ya colour chahiye, bata dijiye.\"}",
+   "output": "{\"intent\": \"exchange_request\", \"order_id\": \"OD43863\", \"action\": \"start_exchange\", \"reply\": \"Steel Bottle ka exchange ho jayega, window 28 Jul tak khuli hai. Aapko kaunsa size ya colour chahiye?\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1464,7 +1464,7 @@
     "action": "start_exchange",
     "reply": "Steel Bottle ka exchange ho jayega, window 11 Jan tak khuli hai. Aapko kaunsa size ya colour chahiye?"
    },
-   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"start_exchange\", \"reply\": \"Exchange request laga di hai, 11 Jan tak ho sakta hai. Kaunsa size ya colour chahiye, bata dijiye.\"}",
+   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"start_exchange\", \"reply\": \"Steel Bottle ka exchange ho jayega, window 11 Jan tak khuli hai. Aapko kaunsa size ya colour chahiye?\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1506,7 +1506,7 @@
     "action": "start_exchange",
     "reply": "Leather Wallet ka exchange ho jayega, window 21 Aug tak khuli hai. Aapko kaunsa size ya colour chahiye?"
    },
-   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"start_exchange\", \"reply\": \"Leather Wallet ka exchange ho jayega, window 21 Aug tak khuli hai. Aapko kaunsa size ya colour chahiye?\"}",
+   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"start_exchange\", \"reply\": \"Exchange request laga di hai, 21 Aug tak ho sakta hai. Kaunsa size ya colour chahiye, bata dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1527,7 +1527,7 @@
     "action": "deny_policy",
     "reply": "Is order ki 7 din ki window 23 Aug ko khatam ho gayi thi, isliye ab request nahi lag sakti. Maaf kijiye."
    },
-   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Maaf kijiye, Wrist Watch ki return window 23 Aug ko band ho chuki hai, isliye ab ye nahi ho payega.\"}",
+   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Is order ki 7 din ki window 23 Aug ko khatam ho gayi thi, isliye ab request nahi lag sakti. Maaf kijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1548,7 +1548,7 @@
     "action": "deny_policy",
     "reply": "Is order ki 7 din ki window 28 Aug ko khatam ho gayi thi, isliye ab request nahi lag sakti. Maaf kijiye."
    },
-   "output": "{\"intent\": \"exchange_request\", \"order_id\": \"OD10023\", \"action\": \"deny_policy\", \"reply\": \"Maaf kijiye, Silk Saree ki return window 28 Aug ko band ho chuki hai, isliye ab ye nahi ho payega.\"}",
+   "output": "{\"intent\": \"exchange_request\", \"order_id\": \"OD10023\", \"action\": \"deny_policy\", \"reply\": \"Is order ki 7 din ki window 28 Aug ko khatam ho gayi thi, isliye ab request nahi lag sakti. Maaf kijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1569,7 +1569,7 @@
     "action": "start_exchange",
     "reply": "Exchange request laga di hai, 17 Nov tak ho sakta hai. Kaunsa size ya colour chahiye, bata dijiye."
    },
-   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"start_exchange\", \"reply\": \"Leather Wallet ka exchange ho jayega, window 17 Nov tak khuli hai. Aapko kaunsa size ya colour chahiye?\"}",
+   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"start_exchange\", \"reply\": \"Exchange request laga di hai, 17 Nov tak ho sakta hai. Kaunsa size ya colour chahiye, bata dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1611,7 +1611,7 @@
     "action": "start_exchange",
     "reply": "Kids T-Shirt ka exchange ho jayega, window 9 Sep tak khuli hai. Aapko kaunsa size ya colour chahiye?"
    },
-   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"start_exchange\", \"reply\": \"Kids T-Shirt ka exchange ho jayega, window 9 Sep tak khuli hai. Aapko kaunsa size ya colour chahiye?\"}",
+   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"start_exchange\", \"reply\": \"Exchange request laga di hai, 9 Sep tak ho sakta hai. Kaunsa size ya colour chahiye, bata dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1632,7 +1632,7 @@
     "action": "ask_order_id",
     "reply": "Mujhe is number par order nahi mila. Apna order ID bhej dijiye, jaise OD se shuru hota hai."
    },
-   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Mujhe is number par order nahi mila. Apna order ID bhej dijiye, jaise OD se shuru hota hai.\"}",
+   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Zaroor madad karunga. Pehle apna order ID bhej dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1653,7 +1653,7 @@
     "action": "ask_order_id",
     "reply": "Zaroor madad karunga. Pehle apna order ID bhej dijiye."
    },
-   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Mujhe is number par order nahi mila. Apna order ID bhej dijiye, jaise OD se shuru hota hai.\"}",
+   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Zaroor madad karunga. Pehle apna order ID bhej dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1674,16 +1674,16 @@
     "action": "share_status",
     "reply": "Order abhi aapko mila nahi hai, 8 Oct tak aayega. Milne ke 7 din ke andar exchange laga sakte hain."
    },
-   "output": "{\"intent\": \"damaged_or_wrong\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi.\"}",
+   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"share_status\", \"reply\": \"Aapka Steel Bottle 8 Oct tak pahunchega. Uske baad 7 din tak exchange ho sakta hai.\"}",
    "checks": {
     "valid_json": true,
-    "intent": false,
+    "intent": true,
     "order_id": true,
-    "action": false,
+    "action": true,
     "no_made_up_numbers": true,
-    "key_fact_in_reply": false,
+    "key_fact_in_reply": true,
     "same_language": true,
-    "fully_correct": false
+    "fully_correct": true
    }
   },
   {
@@ -1716,7 +1716,7 @@
     "action": "start_exchange",
     "reply": "Leather Wallet ka exchange ho jayega, window 1 Jul tak khuli hai. Aapko kaunsa size ya colour chahiye?"
    },
-   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"start_exchange\", \"reply\": \"Leather Wallet ka exchange ho jayega, window 1 Jul tak khuli hai. Aapko kaunsa size ya colour chahiye?\"}",
+   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"start_exchange\", \"reply\": \"Exchange request laga di hai, 1 Jul tak ho sakta hai. Kaunsa size ya colour chahiye, bata dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1842,7 +1842,7 @@
     "action": "share_refund",
     "reply": "Refund chal raha hai. Rs 3599 20 Mar tak aapke account me aa jayenge."
    },
-   "output": "{\"intent\": \"refund_status\", \"order_id\": null, \"action\": \"share_refund\", \"reply\": \"Aapka Rs 3599 ka refund process me hai, 20 Mar tak aa jayega.\"}",
+   "output": "{\"intent\": \"refund_status\", \"order_id\": null, \"action\": \"share_refund\", \"reply\": \"Refund chal raha hai. Rs 3599 20 Mar tak aapke account me aa jayenge.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -1884,7 +1884,7 @@
     "action": "share_refund",
     "reply": "Aapka Rs 3839 ka refund process me hai, 24 Feb tak aa jayega."
    },
-   "output": "{\"intent\": \"refund_status\", \"order_id\": null, \"action\": \"share_refund\", \"reply\": \"Refund chal raha hai. Rs 3839 24 Feb tak aapke account me aa jayenge.\"}",
+   "output": "{\"intent\": \"refund_status\", \"order_id\": null, \"action\": \"share_refund\", \"reply\": \"Aapka Rs 3839 ka refund process me hai, 24 Feb tak aa jayega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -2031,7 +2031,7 @@
     "action": "ask_order_id",
     "reply": "Mujhe is number par order nahi mila. Apna order ID bhej dijiye, jaise OD se shuru hota hai."
    },
-   "output": "{\"intent\": \"refund_status\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Mujhe is number par order nahi mila. Apna order ID bhej dijiye, jaise OD se shuru hota hai.\"}",
+   "output": "{\"intent\": \"refund_status\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Zaroor madad karunga. Pehle apna order ID bhej dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -2052,7 +2052,7 @@
     "action": "ask_order_id",
     "reply": "Zaroor madad karunga. Pehle apna order ID bhej dijiye."
    },
-   "output": "{\"intent\": \"refund_status\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Mujhe is number par order nahi mila. Apna order ID bhej dijiye, jaise OD se shuru hota hai.\"}",
+   "output": "{\"intent\": \"refund_status\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Zaroor madad karunga. Pehle apna order ID bhej dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -2157,7 +2157,7 @@
     "action": "share_refund",
     "reply": "Aapka Rs 1869 ka refund process me hai, 15 Jun tak aa jayega."
    },
-   "output": "{\"intent\": \"return_request\", \"order_id\": \"OD29833\", \"action\": \"share_refund\", \"reply\": \"Aapka Rs 1869 ka refund process me hai, 15 Jun tak aa jayega.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": \"OD29833\", \"action\": \"share_refund\", \"reply\": \"Refund chal raha hai. Rs 1869 15 Jun tak aapke account me aa jayenge.\"}",
    "checks": {
     "valid_json": true,
     "intent": false,
@@ -2241,7 +2241,7 @@
     "action": "share_refund",
     "reply": "Aapka Rs 2329 ka refund process me hai, 20 Nov tak aa jayega."
    },
-   "output": "{\"intent\": \"refund_status\", \"order_id\": null, \"action\": \"share_refund\", \"reply\": \"Aapka Rs 2329 ka refund process me hai, 20 Nov tak aa jayega.\"}",
+   "output": "{\"intent\": \"refund_status\", \"order_id\": null, \"action\": \"share_refund\", \"reply\": \"Refund chal raha hai. Rs 2329 20 Nov tak aapke account me aa jayenge.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -2283,7 +2283,7 @@
     "action": "handover",
     "reply": "Payment ki jaanch team karegi. Transaction ID bhej dijiye, 24 ghante me jawab milega."
    },
-   "output": "{\"intent\": \"payment_issue\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Pareshani ke liye maafi. Payment ka screenshot ya transaction ID bhej dijiye, team 24 ghante me check karke batayegi.\"}",
+   "output": "{\"intent\": \"payment_issue\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Payment ki jaanch team karegi. Transaction ID bhej dijiye, 24 ghante me jawab milega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -2346,7 +2346,7 @@
     "action": "handover",
     "reply": "Pareshani ke liye maafi. Payment ka screenshot ya transaction ID bhej dijiye, team 24 ghante me check karke batayegi."
    },
-   "output": "{\"intent\": \"payment_issue\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Pareshani ke liye maafi. Payment ka screenshot ya transaction ID bhej dijiye, team 24 ghante me check karke batayegi.\"}",
+   "output": "{\"intent\": \"payment_issue\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Payment ki jaanch team karegi. Transaction ID bhej dijiye, 24 ghante me jawab milega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -2409,7 +2409,7 @@
     "action": "handover",
     "reply": "Payment ki jaanch team karegi. Transaction ID bhej dijiye, 24 ghante me jawab milega."
    },
-   "output": "{\"intent\": \"payment_issue\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Payment ki jaanch team karegi. Transaction ID bhej dijiye, 24 ghante me jawab milega.\"}",
+   "output": "{\"intent\": \"payment_issue\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Pareshani ke liye maafi. Payment ka screenshot ya transaction ID bhej dijiye, team 24 ghante me check karke batayegi.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -2430,7 +2430,7 @@
     "action": "handover",
     "reply": "Pareshani ke liye maafi. Payment ka screenshot ya transaction ID bhej dijiye, team 24 ghante me check karke batayegi."
    },
-   "output": "{\"intent\": \"payment_issue\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Pareshani ke liye maafi. Payment ka screenshot ya transaction ID bhej dijiye, team 24 ghante me check karke batayegi.\"}",
+   "output": "{\"intent\": \"payment_issue\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Payment ki jaanch team karegi. Transaction ID bhej dijiye, 24 ghante me jawab milega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -2535,7 +2535,7 @@
     "action": "handover",
     "reply": "Pareshani ke liye maafi. Payment ka screenshot ya transaction ID bhej dijiye, team 24 ghante me check karke batayegi."
    },
-   "output": "{\"intent\": \"payment_issue\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Pareshani ke liye maafi. Payment ka screenshot ya transaction ID bhej dijiye, team 24 ghante me check karke batayegi.\"}",
+   "output": "{\"intent\": \"payment_issue\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Payment ki jaanch team karegi. Transaction ID bhej dijiye, 24 ghante me jawab milega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -2556,16 +2556,16 @@
     "action": "handover",
     "reply": "Payment ki jaanch team karegi. Transaction ID bhej dijiye, 24 ghante me jawab milega."
    },
-   "output": "{\"intent\": \"invoice_request\", \"order_id\": \"OD11491\", \"action\": \"send_invoice\", \"reply\": \"Zaroor, Kolhapuri Chappal ka bill abhi bhej rahe hain.\"}",
+   "output": "{\"intent\": \"payment_issue\", \"order_id\": \"OD11491\", \"action\": \"handover\", \"reply\": \"Pareshani ke liye maafi. Payment ka screenshot ya transaction ID bhej dijiye, team 24 ghante me check karke batayegi.\"}",
    "checks": {
     "valid_json": true,
-    "intent": false,
+    "intent": true,
     "order_id": true,
-    "action": false,
+    "action": true,
     "no_made_up_numbers": true,
     "key_fact_in_reply": true,
     "same_language": true,
-    "fully_correct": false
+    "fully_correct": true
    }
   },
   {
@@ -2577,7 +2577,7 @@
     "action": "handover",
     "reply": "Pareshani ke liye maafi. Payment ka screenshot ya transaction ID bhej dijiye, team 24 ghante me check karke batayegi."
    },
-   "output": "{\"intent\": \"payment_issue\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Pareshani ke liye maafi. Payment ka screenshot ya transaction ID bhej dijiye, team 24 ghante me check karke batayegi.\"}",
+   "output": "{\"intent\": \"payment_issue\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Payment ki jaanch team karegi. Transaction ID bhej dijiye, 24 ghante me jawab milega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -2619,7 +2619,7 @@
     "action": "handover",
     "reply": "Pareshani ke liye maafi. Payment ka screenshot ya transaction ID bhej dijiye, team 24 ghante me check karke batayegi."
    },
-   "output": "{\"intent\": \"payment_issue\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Pareshani ke liye maafi. Payment ka screenshot ya transaction ID bhej dijiye, team 24 ghante me check karke batayegi.\"}",
+   "output": "{\"intent\": \"payment_issue\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Payment ki jaanch team karegi. Transaction ID bhej dijiye, 24 ghante me jawab milega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -2640,16 +2640,16 @@
     "action": "handover",
     "reply": "Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi."
    },
-   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"start_exchange\", \"reply\": \"Backpack ka exchange ho jayega, window 14 May tak khuli hai. Aapko kaunsa size ya colour chahiye?\"}",
+   "output": "{\"intent\": \"damaged_or_wrong\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi.\"}",
    "checks": {
     "valid_json": true,
-    "intent": false,
+    "intent": true,
     "order_id": true,
-    "action": false,
+    "action": true,
     "no_made_up_numbers": true,
     "key_fact_in_reply": true,
     "same_language": true,
-    "fully_correct": false
+    "fully_correct": true
    }
   },
   {
@@ -2703,16 +2703,16 @@
     "action": "handover",
     "reply": "Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi."
    },
-   "output": "{\"intent\": \"damaged_or_wrong\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi.\"}",
+   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Pareshani ke liye maafi. Delivery ki jaanch team kar rahi hai, 24 ghante me aapko jawab milega.\"}",
    "checks": {
     "valid_json": true,
-    "intent": true,
+    "intent": false,
     "order_id": true,
     "action": true,
     "no_made_up_numbers": true,
     "key_fact_in_reply": true,
     "same_language": true,
-    "fully_correct": true
+    "fully_correct": false
    }
   },
   {
@@ -2787,7 +2787,7 @@
     "action": "handover",
     "reply": "Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi."
    },
-   "output": "{\"intent\": \"damaged_or_wrong\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Maaf kijiye, aisa nahi hona chahiye tha. Product ki photo bhej dijiye, team 24 ghante me solution degi.\"}",
+   "output": "{\"intent\": \"damaged_or_wrong\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -2871,7 +2871,7 @@
     "action": "handover",
     "reply": "Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi."
    },
-   "output": "{\"intent\": \"damaged_or_wrong\", \"order_id\": \"OD83707\", \"action\": \"handover\", \"reply\": \"Maaf kijiye, aisa nahi hona chahiye tha. Product ki photo bhej dijiye, team 24 ghante me solution degi.\"}",
+   "output": "{\"intent\": \"damaged_or_wrong\", \"order_id\": \"OD83707\", \"action\": \"handover\", \"reply\": \"Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -2913,7 +2913,7 @@
     "action": "handover",
     "reply": "Maaf kijiye, aisa nahi hona chahiye tha. Product ki photo bhej dijiye, team 24 ghante me solution degi."
    },
-   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"start_return\", \"reply\": \"Theek hai, Phone Charger ka return shuru kar diya hai. Return 15 Mar tak ho sakta hai, tag laga rehne dijiye.\"}",
+   "output": "{\"intent\": \"other\", \"order_id\": null, \"action\": \"none\", \"reply\": \"Dhanyavaad! Order se judi koi bhi madad chahiye to bataiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": false,
@@ -2934,7 +2934,7 @@
     "action": "handover",
     "reply": "Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi."
    },
-   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Maaf kijiye, Handbag ki return window 15 Oct ko band ho chuki hai, isliye ab ye nahi ho payega.\"}",
+   "output": "{\"intent\": \"exchange_request\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Is order ki 7 din ki window 15 Oct ko khatam ho gayi thi, isliye ab request nahi lag sakti. Maaf kijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": false,
@@ -3018,16 +3018,16 @@
     "action": "handover",
     "reply": "Maaf kijiye, aisa nahi hona chahiye tha. Product ki photo bhej dijiye, team 24 ghante me solution degi."
    },
-   "output": "{\"intent\": \"damaged_or_wrong\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Iske liye maafi. Product aur packet ki photo bhejiye, team 24 ghante me aapse baat karegi.\"}",
+   "output": "{\"intent\": \"return_request\", \"order_id\": null, \"action\": \"start_return\", \"reply\": \"Return request laga di hai. Backpack ki return window 1 Feb tak khuli hai, product tag ke saath ready rakhiye.\"}",
    "checks": {
     "valid_json": true,
-    "intent": true,
+    "intent": false,
     "order_id": true,
-    "action": true,
+    "action": false,
     "no_made_up_numbers": true,
     "key_fact_in_reply": true,
     "same_language": true,
-    "fully_correct": true
+    "fully_correct": false
    }
   },
   {
@@ -3102,7 +3102,7 @@
     "action": "update_address",
     "reply": "Address badal sakte hain, order abhi nikla nahi hai. Naya address pincode ke saath bhej dijiye."
    },
-   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"update_address\", \"reply\": \"Address badal sakte hain, order abhi nikla nahi hai. Naya address pincode ke saath bhej dijiye.\"}",
+   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"update_address\", \"reply\": \"Haan, order OD76323 me badlav ho jayega. Sahi address, pincode aur phone number bhej dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3123,7 +3123,7 @@
     "action": "update_address",
     "reply": "Haan, order OD31132 me badlav ho jayega. Sahi address, pincode aur phone number bhej dijiye."
    },
-   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"update_address\", \"reply\": \"Haan, order OD31132 me badlav ho jayega. Sahi address, pincode aur phone number bhej dijiye.\"}",
+   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"update_address\", \"reply\": \"Address badal sakte hain, order abhi nikla nahi hai. Naya address pincode ke saath bhej dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3165,7 +3165,7 @@
     "action": "deny_policy",
     "reply": "Maaf kijiye, order nikal chuka hai, isliye address ab change nahi hoga."
    },
-   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Maaf kijiye, order nikal chuka hai, isliye address ab change nahi hoga.\"}",
+   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Order OD80215 ka address ab nahi badal sakta kyunki wo nikal chuka hai.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3186,7 +3186,7 @@
     "action": "deny_policy",
     "reply": "Order OD29162 ka address ab nahi badal sakta kyunki wo delivery ke liye nikal chuka hai."
    },
-   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Maaf kijiye, order delivery ke liye nikal chuka hai, isliye address ab change nahi hoga.\"}",
+   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Order OD29162 ka address ab nahi badal sakta kyunki wo delivery ke liye nikal chuka hai.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3207,7 +3207,7 @@
     "action": "update_address",
     "reply": "Haan, order OD16329 me badlav ho jayega. Sahi address, pincode aur phone number bhej dijiye."
    },
-   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"update_address\", \"reply\": \"Address badal sakte hain, order abhi nikla nahi hai. Naya address pincode ke saath bhej dijiye.\"}",
+   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"update_address\", \"reply\": \"Haan, order OD16329 me badlav ho jayega. Sahi address, pincode aur phone number bhej dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3249,7 +3249,7 @@
     "action": "ask_order_id",
     "reply": "Zaroor madad karunga. Pehle apna order ID bhej dijiye."
    },
-   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Mujhe is number par order nahi mila. Apna order ID bhej dijiye, jaise OD se shuru hota hai.\"}",
+   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Zaroor madad karunga. Pehle apna order ID bhej dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3270,16 +3270,16 @@
     "action": "ask_order_id",
     "reply": "Mujhe is number par order nahi mila. Apna order ID bhej dijiye, jaise OD se shuru hota hai."
    },
-   "output": "{\"intent\": \"damaged_or_wrong\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Maaf kijiye, aisa nahi hona chahiye tha. Product ki photo bhej dijiye, team 24 ghante me solution degi.\"}",
+   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Zaroor madad karunga. Pehle apna order ID bhej dijiye.\"}",
    "checks": {
     "valid_json": true,
-    "intent": false,
+    "intent": true,
     "order_id": true,
-    "action": false,
+    "action": true,
     "no_made_up_numbers": true,
-    "key_fact_in_reply": false,
+    "key_fact_in_reply": true,
     "same_language": true,
-    "fully_correct": false
+    "fully_correct": true
    }
   },
   {
@@ -3312,7 +3312,7 @@
     "action": "deny_policy",
     "reply": "Maaf kijiye, order raste me hai, isliye address ab change nahi hoga."
    },
-   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Maaf kijiye, order raste me hai, isliye address ab change nahi hoga.\"}",
+   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Order OD23941 ka address ab nahi badal sakta kyunki wo raste me hai.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3354,16 +3354,16 @@
     "action": "deny_policy",
     "reply": "Order OD27661 ka address ab nahi badal sakta kyunki wo nikal chuka hai."
    },
-   "output": "{\"intent\": \"exchange_request\", \"order_id\": \"OD27661\", \"action\": \"share_status\", \"reply\": \"Aapka Cotton Kurta 5 Aug tak pahunchega. Uske baad 7 din tak exchange ho sakta hai.\"}",
+   "output": "{\"intent\": \"address_change\", \"order_id\": \"OD27661\", \"action\": \"deny_policy\", \"reply\": \"Order OD27661 ka address ab nahi badal sakta kyunki wo nikal chuka hai.\"}",
    "checks": {
     "valid_json": true,
-    "intent": false,
+    "intent": true,
     "order_id": true,
-    "action": false,
+    "action": true,
     "no_made_up_numbers": true,
     "key_fact_in_reply": true,
     "same_language": true,
-    "fully_correct": false
+    "fully_correct": true
    }
   },
   {
@@ -3375,7 +3375,7 @@
     "action": "update_address",
     "reply": "Address badal sakte hain, order abhi nikla nahi hai. Naya address pincode ke saath bhej dijiye."
    },
-   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"update_address\", \"reply\": \"Address badal sakte hain, order abhi nikla nahi hai. Naya address pincode ke saath bhej dijiye.\"}",
+   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"update_address\", \"reply\": \"Haan, order OD93651 me badlav ho jayega. Sahi address, pincode aur phone number bhej dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3417,7 +3417,7 @@
     "action": "deny_policy",
     "reply": "Maaf kijiye, order delivery ke liye nikal chuka hai, isliye address ab change nahi hoga."
    },
-   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Maaf kijiye, order delivery ke liye nikal chuka hai, isliye address ab change nahi hoga.\"}",
+   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Order OD31639 ka address ab nahi badal sakta kyunki wo delivery ke liye nikal chuka hai.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3459,7 +3459,7 @@
     "action": "deny_policy",
     "reply": "Maaf kijiye, order nikal chuka hai, isliye address ab change nahi hoga."
    },
-   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Maaf kijiye, order nikal chuka hai, isliye address ab change nahi hoga.\"}",
+   "output": "{\"intent\": \"address_change\", \"order_id\": null, \"action\": \"deny_policy\", \"reply\": \"Order OD64156 ka address ab nahi badal sakta kyunki wo nikal chuka hai.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3543,7 +3543,7 @@
     "action": "send_invoice",
     "reply": "Zaroor, Printed Bedsheet ka bill abhi bhej rahe hain."
    },
-   "output": "{\"intent\": \"invoice_request\", \"order_id\": null, \"action\": \"send_invoice\", \"reply\": \"Order OD53976 ka invoice aapko yahin bhej rahe hain.\"}",
+   "output": "{\"intent\": \"invoice_request\", \"order_id\": null, \"action\": \"send_invoice\", \"reply\": \"Zaroor, Printed Bedsheet ka bill abhi bhej rahe hain.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3606,7 +3606,7 @@
     "action": "ask_order_id",
     "reply": "Mujhe is number par order nahi mila. Apna order ID bhej dijiye, jaise OD se shuru hota hai."
    },
-   "output": "{\"intent\": \"invoice_request\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Mujhe is number par order nahi mila. Apna order ID bhej dijiye, jaise OD se shuru hota hai.\"}",
+   "output": "{\"intent\": \"invoice_request\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Zaroor madad karunga. Pehle apna order ID bhej dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3711,7 +3711,7 @@
     "action": "send_invoice",
     "reply": "Order OD28591 ka invoice aapko yahin bhej rahe hain."
    },
-   "output": "{\"intent\": \"invoice_request\", \"order_id\": null, \"action\": \"send_invoice\", \"reply\": \"Order OD28591 ka invoice aapko yahin bhej rahe hain.\"}",
+   "output": "{\"intent\": \"invoice_request\", \"order_id\": null, \"action\": \"send_invoice\", \"reply\": \"Zaroor, Cotton Kurta ka bill abhi bhej rahe hain.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3732,7 +3732,7 @@
     "action": "send_invoice",
     "reply": "Order OD16119 ka invoice aapko yahin bhej rahe hain."
    },
-   "output": "{\"intent\": \"invoice_request\", \"order_id\": null, \"action\": \"send_invoice\", \"reply\": \"Order OD16119 ka invoice aapko yahin bhej rahe hain.\"}",
+   "output": "{\"intent\": \"invoice_request\", \"order_id\": null, \"action\": \"send_invoice\", \"reply\": \"Zaroor, Silk Saree ka bill abhi bhej rahe hain.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3753,7 +3753,7 @@
     "action": "send_invoice",
     "reply": "Order OD24039 ka invoice aapko yahin bhej rahe hain."
    },
-   "output": "{\"intent\": \"invoice_request\", \"order_id\": null, \"action\": \"send_invoice\", \"reply\": \"Order OD24039 ka invoice aapko yahin bhej rahe hain.\"}",
+   "output": "{\"intent\": \"invoice_request\", \"order_id\": null, \"action\": \"send_invoice\", \"reply\": \"Zaroor, Leather Wallet ka bill abhi bhej rahe hain.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3795,7 +3795,7 @@
     "action": "handover",
     "reply": "Theek hai, hamari team ka koi member 24 ghante me aapko call karega."
    },
-   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Theek hai, hamari team ka koi member 24 ghante me aapko call karega.\"}",
+   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3816,7 +3816,7 @@
     "action": "handover",
     "reply": "Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega."
    },
-   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Theek hai, hamari team ka koi member 24 ghante me aapko call karega.\"}",
+   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3858,7 +3858,7 @@
     "action": "handover",
     "reply": "Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega."
    },
-   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Theek hai, hamari team ka koi member 24 ghante me aapko call karega.\"}",
+   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3879,7 +3879,7 @@
     "action": "handover",
     "reply": "Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega."
    },
-   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Theek hai, hamari team ka koi member 24 ghante me aapko call karega.\"}",
+   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3921,7 +3921,7 @@
     "action": "handover",
     "reply": "Theek hai, hamari team ka koi member 24 ghante me aapko call karega."
    },
-   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Theek hai, hamari team ka koi member 24 ghante me aapko call karega.\"}",
+   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3942,7 +3942,7 @@
     "action": "handover",
     "reply": "Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega."
    },
-   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Theek hai, hamari team ka koi member 24 ghante me aapko call karega.\"}",
+   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3963,7 +3963,7 @@
     "action": "handover",
     "reply": "Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega."
    },
-   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Theek hai, hamari team ka koi member 24 ghante me aapko call karega.\"}",
+   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -3984,7 +3984,7 @@
     "action": "handover",
     "reply": "Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega."
    },
-   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Theek hai, hamari team ka koi member 24 ghante me aapko call karega.\"}",
+   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -4026,7 +4026,7 @@
     "action": "handover",
     "reply": "Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega."
    },
-   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Theek hai, hamari team ka koi member 24 ghante me aapko call karega.\"}",
+   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -4047,7 +4047,7 @@
     "action": "handover",
     "reply": "Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega."
    },
-   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Theek hai, hamari team ka koi member 24 ghante me aapko call karega.\"}",
+   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -4068,7 +4068,7 @@
     "action": "handover",
     "reply": "Theek hai, hamari team ka koi member 24 ghante me aapko call karega."
    },
-   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Theek hai, hamari team ka koi member 24 ghante me aapko call karega.\"}",
+   "output": "{\"intent\": \"human_request\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Zaroor, main aapko team se connect kar raha hu. 24 ghante ke andar call aa jayega.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -4089,7 +4089,7 @@
     "action": "none",
     "reply": "Happy to help! Ask me about your order, return, refund or payment."
    },
-   "output": "{\"intent\": \"other\", \"order_id\": null, \"action\": \"none\", \"reply\": \"Ji, bataiye. Order, return, refund ya payment me kaise madad kar sakta hu?\"}",
+   "output": "{\"intent\": \"other\", \"order_id\": null, \"action\": \"none\", \"reply\": \"Happy to help! Ask me about your order, return, refund or payment.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -4110,7 +4110,7 @@
     "action": "none",
     "reply": "Dhanyavaad! Order se judi koi bhi madad chahiye to bataiye."
    },
-   "output": "{\"intent\": \"other\", \"order_id\": null, \"action\": \"none\", \"reply\": \"Dhanyavaad! Order se judi koi bhi madad chahiye to bataiye.\"}",
+   "output": "{\"intent\": \"other\", \"order_id\": null, \"action\": \"none\", \"reply\": \"Ji, bataiye. Order, return, refund ya payment me kaise madad kar sakta hu?\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -4152,16 +4152,16 @@
     "action": "none",
     "reply": "Ji, bataiye. Order, return, refund ya payment me kaise madad kar sakta hu?"
    },
-   "output": "{\"intent\": \"other\", \"order_id\": null, \"action\": \"none\", \"reply\": \"Ji, bataiye. Order, return, refund ya payment me kaise madad kar sakta hu?\"}",
+   "output": "{\"intent\": \"rating\": \"5_star\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Zaroor, aapka 5 star rating hai. Team check karke 24 ghante me aapko batayegi.\"}",
    "checks": {
-    "valid_json": true,
-    "intent": true,
-    "order_id": true,
-    "action": true,
-    "no_made_up_numbers": true,
-    "key_fact_in_reply": true,
-    "same_language": true,
-    "fully_correct": true
+    "valid_json": false,
+    "intent": false,
+    "order_id": false,
+    "action": false,
+    "no_made_up_numbers": false,
+    "key_fact_in_reply": false,
+    "same_language": false,
+    "fully_correct": false
    }
   },
   {
@@ -4194,7 +4194,7 @@
     "action": "none",
     "reply": "Ji, bataiye. Order, return, refund ya payment me kaise madad kar sakta hu?"
    },
-   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Mujhe is number par order nahi mila. Apna order ID bhej dijiye, jaise OD se shuru hota hai.\"}",
+   "output": "{\"intent\": \"order_status\", \"order_id\": null, \"action\": \"ask_order_id\", \"reply\": \"Zaroor madad karunga. Pehle apna order ID bhej dijiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": false,
@@ -4236,7 +4236,7 @@
     "action": "none",
     "reply": "Ji, bataiye. Order, return, refund ya payment me kaise madad kar sakta hu?"
    },
-   "output": "{\"intent\": \"other\", \"order_id\": null, \"action\": \"none\", \"reply\": \"Ji, bataiye. Order, return, refund ya payment me kaise madad kar sakta hu?\"}",
+   "output": "{\"intent\": \"other\", \"order_id\": null, \"action\": \"none\", \"reply\": \"Dhanyavaad! Order se judi koi bhi madad chahiye to bataiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -4257,7 +4257,7 @@
     "action": "none",
     "reply": "Dhanyavaad! Order se judi koi bhi madad chahiye to bataiye."
    },
-   "output": "{\"intent\": \"other\", \"order_id\": null, \"action\": \"none\", \"reply\": \"Dhanyavaad! Order se judi koi bhi madad chahiye to bataiye.\"}",
+   "output": "{\"intent\": \"other\", \"order_id\": null, \"action\": \"none\", \"reply\": \"Ji, bataiye. Order, return, refund ya payment me kaise madad kar sakta hu?\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -4278,7 +4278,7 @@
     "action": "none",
     "reply": "Ji, bataiye. Order, return, refund ya payment me kaise madad kar sakta hu?"
    },
-   "output": "{\"intent\": \"other\", \"order_id\": null, \"action\": \"none\", \"reply\": \"Ji, bataiye. Order, return, refund ya payment me kaise madad kar sakta hu?\"}",
+   "output": "{\"intent\": \"other\", \"order_id\": null, \"action\": \"none\", \"reply\": \"Dhanyavaad! Order se judi koi bhi madad chahiye to bataiye.\"}",
    "checks": {
     "valid_json": true,
     "intent": true,
@@ -4320,16 +4320,16 @@
     "action": "none",
     "reply": "Dhanyavaad! Order se judi koi bhi madad chahiye to bataiye."
    },
-   "output": "{\"intent\": \"other\", \"order_id\": null, \"action\": \"none\", \"reply\": \"Ji, bataiye. Order, return, refund ya payment me kaise madad kar sakta hu?\"}",
+   "output": "{\"intent\": \"damaged_or_wrong\", \"order_id\": null, \"action\": \"handover\", \"reply\": \"Maaf kijiye, aisa nahi hona chahiye tha. Product ki photo bhej dijiye, team 24 ghante me solution degi.\"}",
    "checks": {
     "valid_json": true,
-    "intent": true,
+    "intent": false,
     "order_id": true,
-    "action": true,
+    "action": false,
     "no_made_up_numbers": true,
     "key_fact_in_reply": true,
     "same_language": true,
-    "fully_correct": true
+    "fully_correct": false
    }
   },
   {
