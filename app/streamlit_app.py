@@ -16,6 +16,7 @@ from hindesk.charts import CHECKS, NAMES, score_chart, training_chart  # noqa: E
 from hindesk.model import generate, load, parse  # noqa: E402
 from hindesk.policy import random_order  # noqa: E402
 from hindesk.prompts import messages  # noqa: E402
+from hindesk.second import reader  # noqa: E402
 
 st.set_page_config(page_title="Hinglish support model", page_icon="💬", layout="wide")
 
@@ -75,7 +76,7 @@ def try_page():
     with cols[0], st.container(border=True):
         st.subheader("After training")
         with st.spinner("Writing..."):
-            r = respond(message, order, run_model)
+            r = respond(message, order, run_model, reader())
         st.chat_message("assistant").write(r.reply)
         if r.stopped:
             st.warning("Stopped by the safety check and sent to a person: " + "; ".join(r.stopped))
@@ -101,6 +102,12 @@ def results_page():
     shown = [k for k in NAMES if k in data]
     for col, k in zip(st.columns(len(shown)), shown):
         col.metric(NAMES[k], f"{data[k]['scores']['action']['value']:.0%}", help="Right action", border=True)
+    safe = json.loads((ROOT / "results/safety.json").read_text())["test"]
+    before, after = safe["safety check only"], safe["with second opinion"]
+    st.info(f"**What reaches the customer.** With the safety check alone, {before['sent_with_wrong_action']} of the "
+            f"{before['sent']} replies sent without a person carried a wrong action. With a second opinion from a small text "
+            f"classifier it is {after['sent_with_wrong_action']} of {after['sent']}, and {after['to_a_person']} of 209 "
+            "messages go to a person.")
     st.altair_chart(score_chart({k: data[k] for k in shown}), width="stretch")
     table = pd.DataFrame({NAMES[k]: {CHECKS[c]: f"{data[k]['scores'][c]['value']:.1%}" for c in CHECKS} for k in shown})
     st.dataframe(table, width="stretch")

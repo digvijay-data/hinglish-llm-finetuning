@@ -47,14 +47,9 @@ def text_of(row):
 
 
 def classic(train, test):
-    from sklearn.feature_extraction.text import TfidfVectorizer
-    from sklearn.linear_model import LogisticRegression
-    from sklearn.pipeline import make_pipeline, make_union
+    from hindesk.second import fit
 
-    model = make_pipeline(make_union(TfidfVectorizer(ngram_range=(1, 2)), TfidfVectorizer(analyzer="char_wb", ngram_range=(2, 5))),
-                          LogisticRegression(C=30, max_iter=2000))
-    model.fit([text_of(r) for r in train], [r["target"] for r in train])
-    return list(model.predict([text_of(r) for r in test]))
+    return list(fit([text_of(r) for r in train], [r["target"] for r in train]).predict([text_of(r) for r in test]))
 
 
 def llm(rows, adapter, base, prompts, batch):

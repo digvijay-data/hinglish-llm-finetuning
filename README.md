@@ -31,6 +31,21 @@ With that check left out it scores 74%, and the trained model 87%.
 "Fully correct" means all of these pass: valid JSON with known labels, request type, order ID, action, the key date is in the reply, no
 date or amount that is missing from the order, and the reply is in the customer's language.
 
+### What reaches the customer
+
+A wrong answer does harm only when it is sent. So every answer passes a safety check, and then a second opinion: a small
+text classifier, which is not an LLM, reads the message on its own. If the two disagree about what the customer wants, a
+person takes the chat. On the same 209 messages:
+
+| | Sent without a person | Of these, wrong action | Handed to a person |
+|---|---:|---:|---:|
+| Safety check only | 147 | 16 (11%) | 62 |
+| **With the second opinion** | **122** | **5 (4%)** | 87 |
+
+The price is that 28 messages go to a person that did not need one, against 6 before. In 60 cases the store policy itself
+asks for a person. The rule was chosen on the 57 development messages, where it stopped all 3 wrong replies.
+`python scripts/safety.py` repeats this from the stored answers in a few seconds.
+
 ### Check on real people's messages
 
 The support messages were made up for this project, so I ran the same training recipe on
@@ -64,14 +79,17 @@ flowchart LR
   prompt --> llm[Qwen3 0.6B<br/>+ trained adapter, 20 MB]
   llm --> json[JSON: request type,<br/>order ID, action, reply]
   json --> guard{Safety check}
-  guard -- passes --> send[Send reply,<br/>run action]
   guard -- fails --> human[Hand over<br/>to a person]
+  guard -- passes --> second{Second opinion<br/>same request?}
+  second -- agrees --> send[Send reply,<br/>run action]
+  second -- disagrees --> human
 ```
 
 1. **Look up.** The shop system finds the order for the customer's phone number and adds one line about it.
 2. **Answer.** The model returns JSON with the request type, order ID, action and reply.
 3. **Check.** Code compares the answer with the store policy and the order. A wrong action, a made-up date or an order ID
    that is not on this number goes to a person instead.
+4. **Ask twice.** A small classifier names the request too. If it reads the message differently, a person decides.
 
 Example output:
 
@@ -121,7 +139,8 @@ Repeat the work:
 python scripts/build_data.py                                   # build the data
 python scripts/train.py                                        # train the adapter, about an hour
 python scripts/evaluate.py --name tuned                        # score it on the 209 messages
-pip install -r requirements-dev.txt && pytest                  # 34 tests, no model needed
+python scripts/safety.py                                       # what the safety checks let through
+pip install -r requirements-dev.txt && pytest                  # 37 tests, no model needed
 ```
 
 Serve it as an API that works with the OpenAI SDK:
@@ -145,7 +164,7 @@ test, both within the margin of error. So the 209 test messages were scored twic
 - **Test messages are made up, not from a real shop.** They were written separately from the training phrases, but in a
   similar style. Expect a lower score on real chats until some of them are added to the training data.
 - **13% of answers are wrong**, mostly from misreading the request: "wapas mangwa lo raste se" (cancel) was taken as a return.
-  The safety check cannot catch a misread request, because the action still fits the request the model thought it saw.
+  The second opinion stops most of these, but not when both make the same mistake, as in this example.
 - **Replies follow the trained wording.** The model fills in facts well but does not hold a long conversation: it answers
   one message at a time.
 - **Roman script only.** Messages in Devanagari were not trained or tested.
@@ -156,7 +175,7 @@ test, both within the margin of error. So the 209 test messages were scored twic
 ## Project layout
 
 ```
-hindesk/     policy, prompts, model loading, checks, safety guard
+hindesk/     policy, prompts, model loading, checks, safety guard, second opinion
 scripts/     build data, train, evaluate, public benchmark, export
 data/        training data and separate dev and test messages
 adapter/     the trained weights (20 MB) and training log

@@ -1,0 +1,50 @@
+{
+ "dev": {
+  "safety check only": {
+   "messages": 57,
+   "sent": 39,
+   "sent_with_wrong_action": 3,
+   "to_a_person": 18,
+   "to_a_person_needlessly": 2
+  },
+  "with second opinion": {
+   "messages": 57,
+   "sent": 36,
+   "sent_with_wrong_action": 0,
+   "to_a_person": 21,
+   "to_a_person_needlessly": 4
+  }
+ },
+ "test": {
+  "safety check only": {
+   "messages": 209,
+   "sent": 147,
+   "sent_with_wrong_action": 16,
+   "to_a_person": 62,
+   "to_a_person_needlessly": 6
+  },
+  "with second opinion": {
+   "messages": 209,
+   "sent": 122,
+   "sent_with_wrong_action": 5,
+   "to_a_person": 87,
+   "to_a_person_needlessly": 28
+  }
+ },
+ "item_names": {
+  "safety check only": {
+   "messages": 30,
+   "sent": 23,
+   "sent_with_wrong_action": 1,
+   "to_a_person": 7,
+   "to_a_person_needlessly": 0
+  },
+  "with second opinion": {
+   "messages": 30,
+   "sent": 20,
+   "sent_with_wrong_action": 0,
+   "to_a_person": 10,
+   "to_a_person_needlessly": 2
+  }
+ }
+}

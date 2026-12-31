@@ -89,3 +89,26 @@ def test_good_answer_is_sent():
 def test_guard_hands_bad_answers_to_a_person(message, change, reason):
     r = respond(message, SHIPPED, lambda chat: json.dumps(GOOD | change))
     assert r.action == "handover" and r.reply == FALLBACK["hi"] and reason in "; ".join(r.stopped)
+
+
+def test_a_second_opinion_stops_a_misread_request():
+    """The answer is perfectly safe for an order_status question. The customer asked for something else."""
+    run = lambda chat: json.dumps(GOOD)  # noqa: E731
+    assert not respond("kab aayega", SHIPPED, run, lambda m: "order_status").stopped
+    r = respond("ye order rok do", SHIPPED, run, lambda m: "cancel_order")
+    assert r.action == "handover" and "cancel_order" in r.stopped[0]
+
+
+def test_the_classifier_reads_simple_requests():
+    pytest.importorskip("sklearn")
+    from hindesk.second import reader
+
+    assert reader()("mera order kab aayega") == "order_status"
+    assert reader()("order cancel kar do") == "cancel_order"
+
+
+def test_published_safety_numbers_repeat():
+    pytest.importorskip("sklearn")
+    from scripts.safety import measure
+
+    assert measure("test") == json.loads((DATA.parent / "results/safety.json").read_text())["test"]

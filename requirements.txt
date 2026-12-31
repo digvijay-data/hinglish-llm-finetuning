@@ -6,3 +6,4 @@ safetensors>=0.5
 streamlit>=1.50
 pandas>=2.2
 altair>=5.5
+scikit-learn>=1.6,<1.14
